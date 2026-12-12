@@ -1,0 +1,50 @@
+---
+layout: default
+title: Works
+permalink: /works/
+summary: "All works by Paula Ojeda, searchable by line of practice, material, medium and authorship."
+---
+{% assign works = site.projects | sort: "order" %}{% assign MAT = site.data.materials %}{% assign MED = site.data.media %}
+{% capture allmats %}{% for w in works %}{% for m in w.materials %}{{ m }}|{% endfor %}{% endfor %}{% endcapture %}{% assign mats = allmats | split: "|" | uniq | sort %}
+{% capture allmed %}{% for w in works %}{% for m in w.media %}{{ m }}|{% endfor %}{% endfor %}{% endcapture %}{% assign meds = allmed | split: "|" | uniq | sort %}
+<div class="works-wrap">
+  <header class="wk-head">
+    <h1 class="page-title">{% include t.html k="works_page" %}</h1>
+    <p class="wk-lede">{% include t.html k="works_lede" %}</p>
+  </header>
+  <div class="wk-layout">
+    <aside class="facets" id="facets">
+      <div class="f-top">
+        <label class="search"><span class="sr">{% include t.html k="search_ph" %}</span><input id="q" type="search" placeholder="{{ site.data.i18n.search_ph.en }}" data-en="{{ site.data.i18n.search_ph.en }}" data-es="{{ site.data.i18n.search_ph.es }}" autocomplete="off"></label>
+        <div class="fg" data-g="line">
+          {% for l in site.data.lines %}{% if l.id != "lab" %}<button type="button" data-v="{{ l.id }}"><i class="dot dot-{{ l.id }}"></i>{% include bi.html en=l.name es=l.name_es %}</button>{% endif %}{% endfor %}</div>
+        <p class="count"><b id="count">{{ works.size }}</b> {% include t.html k="results" %} · <button type="button" id="clear">{% include t.html k="clear" %}</button></p>
+      </div>
+      <details class="fdet"><summary>{% include t.html k="more_filters" %}</summary>
+      <div class="f-more">
+      <div class="fg" data-g="mat"><h3>{% include t.html k="f_material" %}</h3>
+        {% for m in mats %}{% if m != "" %}<button type="button" data-v="{{ m }}">{% assign mm = MAT[m] %}{% include bi.html en=mm.en es=mm.es %}</button>{% endif %}{% endfor %}</div>
+      <div class="fg" data-g="med"><h3>{% include t.html k="f_medium" %}</h3>
+        {% for m in meds %}{% if m != "" %}<button type="button" data-v="{{ m | slugify }}">{% assign md = MED[m] %}{% if md %}{% include bi.html en=md.en es=md.es %}{% else %}{{ m }}{% endif %}</button>{% endif %}{% endfor %}</div>
+      <div class="fg" data-g="auth"><h3>{% include t.html k="f_auth" %}</h3>
+        <button type="button" data-v="solo">{% include t.html k="solo_s" %}</button><button type="button" data-v="team">{% include t.html k="team_s" %}</button></div>
+      </div>
+      </details>
+    </aside>
+    <div class="wk-grid" id="wk-grid">
+    {% for w in works %}
+      <a class="wk{% if w.wip %} wip{% endif %}" href="{{ w.url | relative_url }}" data-line="{{ w.lines | join: ' ' }}" data-mat="{{ w.materials | join: ' ' }}" data-med="{% for m in w.media %}{{ m | slugify }} {% endfor %}" data-auth="{% if w.solo %}solo{% else %}team{% endif %}" data-text="{{ w.title | downcase }} {{ w.title_es | downcase }} {{ w.subtitle | downcase }} {{ w.subtitle_es | downcase }} {{ w.year }} {{ w.place | downcase }}">
+        <div class="wk-img">{% if w.cover and w.cover != "" %}<img src="{{ w.cover | relative_url }}" alt="" loading="lazy">{% else %}<canvas class="strata" data-seed="{{ w.slug }}" aria-hidden="true"></canvas>{% endif %}
+          <span class="wk-tag">[ {% include bi.html en=w.tag es=w.tag_es %} ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>{{ w.year }}</span><span>{% for l in w.lines %}<i class="dot dot-{{ l }}"></i>{% endfor %}</span><span>{% if w.solo %}{% include t.html k="solo_s" %}{% else %}{% include t.html k="team_s" %}{% endif %}</span></div>
+          <h2>{% include bi.html en=w.title es=w.title_es %}</h2>
+          <p>{% include bi.html en=w.summary es=w.summary_es %}{% if w.status and w.status != "" %} <em>● {% include bi.html en=w.status es=w.status_es %}</em>{% endif %}</p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    {% endfor %}
+    </div>
+  </div>
+  <p class="empty" id="empty" hidden>{% include t.html k="no_match" %}</p>
+</div>

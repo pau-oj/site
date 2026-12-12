@@ -1,0 +1,30 @@
+# Trabajo de diseño aplicado (clientes, empleos). Separado de la obra de investigación.
+# Los campos que terminan en _es son la versión en español.
+- name: Aleph
+  when: 2026 – now
+  when_es: 2026 – hoy
+  role: Visual & interaction designer
+  role_es: Diseñadora visual y de interacción
+  text: AI-driven learning products for underserved Colombian students, with the Ministry of Education and a Harvard Business School alliance.
+  text_es: Productos educativos con IA para estudiantes colombianos de poblaciones desatendidas, con el Ministerio de Educación y una alianza con Harvard Business School.
+- name: Sintopía Lab
+  when: 2025
+  role: Co-founder and technology director
+  role_es: Cofundadora y directora de tecnología
+  text: Interactive modules and creative technology for clients. Paused in 2026.
+  text_es: Módulos interactivos y tecnología creativa para clientes. En pausa en 2026.
+- name: Data Science, Universidad de los Andes
+  name_es: Ciencia de Datos, Universidad de los Andes
+  when: 2025
+  role: Assistant designer
+  role_es: Diseñadora asistente
+  text: Visual material and prototypes that explain data concepts to incoming students.
+  text_es: Material visual y prototipos que explican conceptos de datos a estudiantes nuevos.
+- name: This website
+  name_es: Este sitio web
+  when: 2026
+  role: Design and code
+  role_es: Diseño y código
+  text: A bilingual portfolio that walks the transect from páramo to city to river. Jekyll, hand-written CSS and JavaScript.
+  text_es: Un portafolio bilingüe que recorre el transecto del páramo a la ciudad y al río. Jekyll, CSS y JavaScript escritos a mano.
+  url: https://github.com/pau-oj/pau_site

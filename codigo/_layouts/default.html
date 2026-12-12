@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+{% include head.html %}
+</head>
+<body class="{% if page.home %}home{% else %}inner{% endif %}{% if page.collection == 'projects' %} work{% endif %}" data-zone="{{ page.zone | default: 0 }}" data-seed="{{ page.title | size }}">
+{% include header.html %}
+<main id="main">
+{{ content }}
+</main>
+<footer class="foot">
+  <span>© {{ site.time | date: "%Y" }} Paula Ojeda · {% include t.html k="location" %}</span>
+  <span><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% for l in site.links %} · <a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</span>
+</footer>
+<script src="{{ '/assets/js/field.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/gen.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/v3.js' | relative_url }}"></script>
+</body>
+</html>

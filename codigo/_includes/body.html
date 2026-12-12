@@ -1,0 +1,1 @@
+{%- assign parts = include.html | split: "<!-- es -->" -%}{%- if parts.size > 1 -%}<div data-l="en">{{ parts[0] }}</div><div data-l="es">{{ parts[1] }}</div>{%- else -%}{{ include.html }}{%- endif -%}

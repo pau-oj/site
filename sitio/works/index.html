@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){var l,d=document.documentElement;try{l=localStorage.getItem("lang")}catch(e){}var q=new URLSearchParams(location.search).get("lang");if(q==="es"||q==="en")l=q;if(!l)l=(navigator.language||"").slice(0,2)==="es"?"es":"en";d.setAttribute("data-lang",l);d.lang=l})()</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Works · Paula Ojeda</title>
+<meta name="description" content="All works by Paula Ojeda, searchable by line of practice, material, medium and authorship.">
+
+<link rel="canonical" href="https://pau-oj.github.io/works/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Paula Ojeda">
+<meta property="og:title" content="Works · Paula Ojeda">
+<meta property="og:description" content="All works by Paula Ojeda, searchable by line of practice, material, medium and authorship.">
+<meta property="og:url" content="https://pau-oj.github.io/works/">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="es_CO">
+<meta property="og:image" content="https://pau-oj.github.io/assets/projects/ladrilludo/ladrilludo_11.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Paula Ojeda">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23f4f5f7'/><polygon points='16,3 20,12 30,13 22,19 25,29 16,23 7,29 10,19 2,13 12,12' fill='%23cc4422'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/v3.css">
+
+</head>
+<body class="inner" data-zone="0" data-seed="5">
+<a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="es">Saltar al contenido</span></a>
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+<header class="bar">
+  <a class="bar-name" href="../index.html">Paula Ojeda<span><span data-l="en">Artist, designer & researcher</span><span data-l="es">Artista, diseñadora e investigadora</span></span></a>
+  <div class="bar-read" aria-hidden="true"><span id="r-zone">PÁRAMO</span> · <span id="r-alt">3200</span> m · <span id="r-fric">0.00</span> fr</div>
+  <nav class="bar-nav" aria-label="Main">
+    <a href="../works/index.html" aria-current="page"><span data-l="en">Works</span><span data-l="es">Obras</span></a>
+    <a href="../about/index.html" ><span data-l="en">About</span><span data-l="es">Sobre mí</span></a>
+    <button class="langbtn" id="langbtn" type="button"><span data-l="en" lang="es">ES</span><span data-l="es" lang="en">EN</span></button>
+  </nav>
+</header>
+
+<main id="main">
+
+
+
+<div class="works-wrap">
+  <header class="wk-head">
+    <h1 class="page-title"><span data-l="en">Works</span><span data-l="es">Obras</span></h1>
+    <p class="wk-lede"><span data-l="en">Every work, searchable by line of practice, material, medium and authorship.</span><span data-l="es">Toda la obra, buscable por línea de práctica, material, medio y autoría.</span></p>
+  </header>
+  <div class="wk-layout">
+    <aside class="facets" id="facets">
+      <div class="f-top">
+        <label class="search"><span class="sr"><span data-l="en">Search works…</span><span data-l="es">Buscar obras…</span></span><input id="q" type="search" placeholder="Search works…" data-en="Search works…" data-es="Buscar obras…" autocomplete="off"></label>
+        <div class="fg" data-g="line">
+          <button type="button" data-v="tangible"><i class="dot dot-tangible"></i><span data-l="en">Tangible Friction</span><span data-l="es">Fricción tangible</span></button><button type="button" data-v="body"><i class="dot dot-body"></i><span data-l="en">Body Narratives</span><span data-l="es">Narrativas del cuerpo</span></button><button type="button" data-v="systems"><i class="dot dot-systems"></i><span data-l="en">Living Systems</span><span data-l="es">Sistemas vivos</span></button></div>
+        <p class="count"><b id="count">13</b> <span data-l="en">works</span><span data-l="es">obras</span> · <button type="button" id="clear"><span data-l="en">Clear</span><span data-l="es">Limpiar</span></button></p>
+      </div>
+      <details class="fdet"><summary><span data-l="en">More filters: material, medium, authorship</span><span data-l="es">Más filtros: material, medio, autoría</span></summary>
+      <div class="f-more">
+      <div class="fg" data-g="mat"><h3><span data-l="en">Material</span><span data-l="es">Material</span></h3>
+        <button type="button" data-v="artificial-flowers"><span data-l="en">Artificial flowers</span><span data-l="es">Flores artificiales</span></button><button type="button" data-v="ceramic"><span data-l="en">Ceramic</span><span data-l="es">Cerámica</span></button><button type="button" data-v="clay"><span data-l="en">Clay</span><span data-l="es">Arcilla</span></button><button type="button" data-v="data"><span data-l="en">Data</span><span data-l="es">Datos</span></button><button type="button" data-v="dice"><span data-l="en">Dice</span><span data-l="es">Dados</span></button><button type="button" data-v="dust"><span data-l="en">Dust</span><span data-l="es">Polvo</span></button><button type="button" data-v="electronics"><span data-l="en">Electronics</span><span data-l="es">Electrónica</span></button><button type="button" data-v="fique">Fique</button><button type="button" data-v="jacquard">Jacquard</button><button type="button" data-v="kaolin"><span data-l="en">Kaolin</span><span data-l="es">Caolín</span></button><button type="button" data-v="leather"><span data-l="en">Leather</span><span data-l="es">Cuero</span></button><button type="button" data-v="led">LED</button><button type="button" data-v="paper"><span data-l="en">Paper</span><span data-l="es">Papel</span></button><button type="button" data-v="pigment"><span data-l="en">Pigment</span><span data-l="es">Pigmento</span></button><button type="button" data-v="sensors"><span data-l="en">Sensors</span><span data-l="es">Sensores</span></button><button type="button" data-v="silk"><span data-l="en">Silk</span><span data-l="es">Seda</span></button><button type="button" data-v="textile"><span data-l="en">Textile</span><span data-l="es">Textil</span></button><button type="button" data-v="thermochromic"><span data-l="en">Thermochromic pigment</span><span data-l="es">Pigmento termocrómico</span></button></div>
+      <div class="fg" data-g="med"><h3><span data-l="en">Medium</span><span data-l="es">Medio</span></h3>
+        <button type="button" data-v="arduino">Arduino</button><button type="button" data-v="code"><span data-l="en">Code</span><span data-l="es">Código</span></button><button type="button" data-v="data-visualization"><span data-l="en">Data visualization</span><span data-l="es">Visualización de datos</span></button><button type="button" data-v="electronics"><span data-l="en">Electronics</span><span data-l="es">Electrónica</span></button><button type="button" data-v="fieldwork"><span data-l="en">Fieldwork</span><span data-l="es">Trabajo de campo</span></button><button type="button" data-v="generative-art"><span data-l="en">Generative art</span><span data-l="es">Arte generativo</span></button><button type="button" data-v="installation"><span data-l="en">Installation</span><span data-l="es">Instalación</span></button><button type="button" data-v="interactive-object">Interactive object</button><button type="button" data-v="machine-learning"><span data-l="en">Machine learning</span><span data-l="es">Aprendizaje automático</span></button><button type="button" data-v="materials"><span data-l="en">Materials</span><span data-l="es">Materiales</span></button><button type="button" data-v="painting"><span data-l="en">Painting</span><span data-l="es">Pintura</span></button><button type="button" data-v="performance">Performance</button><button type="button" data-v="photography"><span data-l="en">Photography</span><span data-l="es">Fotografía</span></button><button type="button" data-v="projection">Projection</button><button type="button" data-v="sculpture"><span data-l="en">Sculpture</span><span data-l="es">Escultura</span></button><button type="button" data-v="site-specific">Site-specific</button><button type="button" data-v="sound"><span data-l="en">Sound</span><span data-l="es">Sonido</span></button><button type="button" data-v="textile"><span data-l="en">Textile</span><span data-l="es">Textil</span></button></div>
+      <div class="fg" data-g="auth"><h3><span data-l="en">Authorship</span><span data-l="es">Autoría</span></h3>
+        <button type="button" data-v="solo"><span data-l="en">Solo</span><span data-l="es">Individual</span></button><button type="button" data-v="team"><span data-l="en">Team</span><span data-l="es">Colectiva</span></button></div>
+      </div>
+      </details>
+    </aside>
+    <div class="wk-grid" id="wk-grid">
+    
+      <a class="wk" href="../works/limite/index.html" data-line="tangible systems" data-mat="leather fique jacquard electronics" data-med="installation sound electronics textile " data-auth="solo" data-text="límite  ten idiophones that wear down until collapse diez idiófonos que se desgastan hasta colapsar 2025 bogotá">
+        <div class="wk-img"><img src="../assets/projects/limite/limite-01-sala-idiofonos.jpg" alt="" loading="lazy">
+          <span class="wk-tag">[ <span data-l="en">Sound installation</span><span data-l="es">Instalación sonora</span> ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>2025</span><span><i class="dot dot-tangible"></i><i class="dot dot-systems"></i></span><span><span data-l="en">Solo</span><span data-l="es">Individual</span></span></div>
+          <h2>Límite</h2>
+          <p><span data-l="en">Ten electromechanical idiophones in leather, fique and jacquard; a polyrhythm that collapses with each interaction.</span><span data-l="es">Diez idiófonos electromecánicos en cuero, fique y jacquard; una polirritmia que colapsa con cada interacción.</span></p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    
+      <a class="wk" href="../works/centinela/index.html" data-line="systems" data-mat="data" data-med="machine-learning installation code projection " data-auth="team" data-text="centinela  making algorithmic discrimination visible hacer visible la discriminación algorítmica 2026 bogotá">
+        <div class="wk-img"><img src="../assets/projects/centinela/centinela-01-proyeccion.jpg" alt="" loading="lazy">
+          <span class="wk-tag">[ <span data-l="en">Algorithmic audit</span><span data-l="es">Auditoría algorítmica</span> ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>2026</span><span><i class="dot dot-systems"></i></span><span><span data-l="en">Team</span><span data-l="es">Colectiva</span></span></div>
+          <h2>Centinela</h2>
+          <p><span data-l="en">An installation that makes algorithmic discrimination visible. Exhibited at Pabellón, 2026.</span><span data-l="es">Una instalación que hace visible la discriminación algorítmica. Se exhibió en Pabellón, 2026.</span> <em>● <span data-l="en">Paper in progress</span><span data-l="es">Artículo en preparación</span></em></p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    
+      <a class="wk" href="../works/ladrilludo/index.html" data-line="tangible" data-mat="clay ceramic sensors" data-med="performance sound electronics " data-auth="team" data-text="ladrilludo  walking-with a brick in bogotá caminar con un ladrillo por bogotá 2025 bogotá, las aguas">
+        <div class="wk-img"><img src="../assets/projects/ladrilludo/ladrilludo_11.jpg" alt="" loading="lazy">
+          <span class="wk-tag">[ <span data-l="en">Public inquiry</span><span data-l="es">Indagación pública</span> ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>2025</span><span><i class="dot dot-tangible"></i></span><span><span data-l="en">Team</span><span data-l="es">Colectiva</span></span></div>
+          <h2>Ladrilludo</h2>
+          <p><span data-l="en">A clay brick with a microphone inside, walked like a pet through Bogotá.</span><span data-l="es">Un ladrillo de arcilla con un micrófono adentro, paseado como mascota por Bogotá.</span></p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    
+      <a class="wk" href="../works/endangered-flowers/index.html" data-line="systems" data-mat="data pigment" data-med="generative-art data-visualization painting " data-auth="solo" data-text="endangered flowers flores en vía de extinción painting with the colour data of disappearing flowers pintar con los datos de color de flores que desaparecen 2026 colombia">
+        <div class="wk-img"><img src="../assets/projects/endangered-flowers/flores-01-cattleya-trianae-shader.jpg" alt="" loading="lazy">
+          <span class="wk-tag">[ <span data-l="en">Generative painting</span><span data-l="es">Pintura generativa</span> ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>2026</span><span><i class="dot dot-systems"></i></span><span><span data-l="en">Solo</span><span data-l="es">Individual</span></span></div>
+          <h2><span data-l="en">Endangered Flowers</span><span data-l="es">Flores en vía de extinción</span></h2>
+          <p><span data-l="en">Digital paintings made only from the colour data of endangered Colombian flowers.</span><span data-l="es">Pinturas digitales hechas solo con los datos de color de flores colombianas en vía de extinción.</span> <em>● <span data-l="en">In development</span><span data-l="es">En desarrollo</span></em></p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    
+      <a class="wk" href="../works/huesped-errante/index.html" data-line="body systems" data-mat="thermochromic electronics" data-med="electronics sculpture code materials " data-auth="team" data-text="huésped errante  circuits mimicking biological decay circuitos que imitan la descomposición biológica 2024 bogotá">
+        <div class="wk-img"><img src="../assets/projects/huesped-errante/huesped-01-dibujo-termico.jpg" alt="" loading="lazy">
+          <span class="wk-tag">[ <span data-l="en">Bio-interaction</span><span data-l="es">Biointeracción</span> ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>2024</span><span><i class="dot dot-body"></i><i class="dot dot-systems"></i></span><span><span data-l="en">Team</span><span data-l="es">Colectiva</span></span></div>
+          <h2>Huésped Errante</h2>
+          <p><span data-l="en">Aluminium, thermosensitive pigment and a circuit: two drawings that appear and vanish like a parasite.</span><span data-l="es">Aluminio, pigmento termosensible y un circuito: dos dibujos que aparecen y se esfuman como un parásito.</span></p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    
+      <a class="wk" href="../works/archive-of-scraps/index.html" data-line="tangible" data-mat="textile" data-med="textile installation " data-auth="solo" data-text="archive of scraps retazos a 16-meter monument to urban waste un monumento de 16 metros al desecho urbano 2022 bogotá">
+        <div class="wk-img"><img src="../assets/projects/archive-of-scraps/retazos-01-cascada.jpg" alt="" loading="lazy">
+          <span class="wk-tag">[ <span data-l="en">Urban archaeology</span><span data-l="es">Arqueología urbana</span> ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>2022</span><span><i class="dot dot-tangible"></i></span><span><span data-l="en">Solo</span><span data-l="es">Individual</span></span></div>
+          <h2><span data-l="en">Archive of Scraps</span><span data-l="es">Retazos</span></h2>
+          <p><span data-l="en">500 discarded textile scraps sewn into a 16 m vertical timeline. The scraps were later donated to make goods for communities in Santander.</span><span data-l="es">500 retazos de tela desechados, cosidos en una línea de tiempo vertical de 16 m. Después se donaron para hacer piezas para comunidades de Santander.</span></p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    
+      <a class="wk" href="../works/doll-house/index.html" data-line="body" data-mat="paper silk dust" data-med="photography sculpture interactive-object " data-auth="solo" data-text="doll house casa de muñecas a pop-up photographic archive of gender roles un archivo fotográfico pop-up de los roles de género 2024 bogotá">
+        <div class="wk-img"><img src="../assets/projects/doll-house/doll-house-01-interior.jpg" alt="" loading="lazy">
+          <span class="wk-tag">[ <span data-l="en">Tactile narrative</span><span data-l="es">Narrativa táctil</span> ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>2024</span><span><i class="dot dot-body"></i></span><span><span data-l="en">Solo</span><span data-l="es">Individual</span></span></div>
+          <h2><span data-l="en">Doll House</span><span data-l="es">Casa de Muñecas</span></h2>
+          <p><span data-l="en">A pop-up photobook inside a dusty doll house tied with a silk bow: how girls are taught to stay small.</span><span data-l="es">Un fotolibro pop-up dentro de una casa de muñecas empolvada atada con un moño de seda: cómo a las niñas les enseñan a hacerse pequeñas.</span></p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    
+      <a class="wk" href="../works/babel/index.html" data-line="systems" data-mat="data sensors" data-med="code sound data-visualization performance " data-auth="team" data-text="babel  transcoding human messages into cosmic binary transcodificar mensajes humanos en binario cósmico 2025 bogotá">
+        <div class="wk-img"><img src="../assets/projects/babel/babel-01-entidad-codificada.jpg" alt="" loading="lazy">
+          <span class="wk-tag">[ <span data-l="en">Data sonification</span><span data-l="es">Sonificación de datos</span> ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>2025</span><span><i class="dot dot-systems"></i></span><span><span data-l="en">Team</span><span data-l="es">Colectiva</span></span></div>
+          <h2>BABEL</h2>
+          <p><span data-l="en">Messages to the cosmos transcoded into binary, colour grids and frequencies.</span><span data-l="es">Mensajes al cosmos transcodificados en binario, retículas de color y frecuencias.</span></p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    
+      <a class="wk" href="../works/social-body/index.html" data-line="body systems" data-mat="dice pigment" data-med="performance painting " data-auth="team" data-text="social body persona social simulating digital chaos through analog chance simular el caos digital con azar análogo 2025 bogotá">
+        <div class="wk-img"><img src="../assets/projects/social-body/social-body-01-lienzo-proyectado.jpg" alt="" loading="lazy">
+          <span class="wk-tag">[ <span data-l="en">Algorithmic performance</span><span data-l="es">Performance algorítmico</span> ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>2025</span><span><i class="dot dot-body"></i><i class="dot dot-systems"></i></span><span><span data-l="en">Team</span><span data-l="es">Colectiva</span></span></div>
+          <h2><span data-l="en">Social Body</span><span data-l="es">Persona Social</span></h2>
+          <p><span data-l="en">An analog algorithm: dice decide the performers' fear and boredom, and their movements become a mural.</span><span data-l="es">Un algoritmo análogo: los dados deciden el miedo y el aburrimiento de los performers, y sus movimientos se vuelven un mural.</span></p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    
+      <a class="wk" href="../works/la-soledad-suena/index.html" data-line="systems body" data-mat="sensors electronics" data-med="installation sound code " data-auth="team" data-text="la soledad suena  translating silence into sound traducir el silencio en sonido 2025 bogotá">
+        <div class="wk-img"><img src="../assets/projects/la-soledad-suena/soledad-01-cama-y-poema.jpg" alt="" loading="lazy">
+          <span class="wk-tag">[ <span data-l="en">Immersive data</span><span data-l="es">Datos inmersivos</span> ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>2025</span><span><i class="dot dot-systems"></i><i class="dot dot-body"></i></span><span><span data-l="en">Team</span><span data-l="es">Colectiva</span></span></div>
+          <h2>La Soledad Suena</h2>
+          <p><span data-l="en">Kinect and TouchDesigner turn a poem about loneliness into a room that reacts to the body.</span><span data-l="es">Kinect y TouchDesigner convierten un poema sobre la soledad en un cuarto que reacciona al cuerpo.</span></p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    
+      <a class="wk" href="../works/traces-of-the-imperceptible/index.html" data-line="systems tangible" data-mat="textile sensors" data-med="installation sound code textile site-specific " data-auth="team" data-text="traces of the imperceptible trazos de lo imperceptible 1.5 km of textile memory in a staircase 1,5 km de memoria textil en una escalera 2024 universidad de los andes, bogotá">
+        <div class="wk-img"><img src="../assets/projects/traces-of-the-imperceptible/trazos-02-escalera-completa.jpg" alt="" loading="lazy">
+          <span class="wk-tag">[ <span data-l="en">Architectural system</span><span data-l="es">Sistema arquitectónico</span> ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>2024</span><span><i class="dot dot-systems"></i><i class="dot dot-tangible"></i></span><span><span data-l="en">Team</span><span data-l="es">Colectiva</span></span></div>
+          <h2><span data-l="en">Traces of the Imperceptible</span><span data-l="es">Trazos de lo Imperceptible</span></h2>
+          <p><span data-l="en">1,500 m of rope in a stairwell and a sound system that remembers everyone who passed.</span><span data-l="es">1.500 m de cuerda en una escalera y un sistema de sonido que recuerda a todos los que pasaron.</span></p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    
+      <a class="wk" href="../works/synthetic-ecosystems/index.html" data-line="systems" data-mat="artificial-flowers led sensors" data-med="electronics sound installation arduino " data-auth="team" data-text="synthetic ecosystems ecosistemas sintéticos teaching code to behave like nature enseñarle al código a comportarse como la naturaleza 2024 bogotá">
+        <div class="wk-img"><img src="../assets/projects/synthetic-ecosystems/ecosistemas-01-mariposa-luz.jpg" alt="" loading="lazy">
+          <span class="wk-tag">[ <span data-l="en">Bio-mimicry</span><span data-l="es">Biomímesis</span> ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>2024</span><span><i class="dot dot-systems"></i></span><span><span data-l="en">Team</span><span data-l="es">Colectiva</span></span></div>
+          <h2><span data-l="en">Synthetic Ecosystems</span><span data-l="es">Ecosistemas sintéticos</span></h2>
+          <p><span data-l="en">Reactive artificial flowers, LED butterflies and generated animal calls: a future with only artificial nature.</span><span data-l="es">Flores artificiales reactivas, mariposas LED y cantos de animales generados: un futuro con solo naturaleza artificial.</span></p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    
+      <a class="wk wip" href="../works/materializacion-de-la-disonancia/index.html" data-line="tangible" data-mat="kaolin clay" data-med="fieldwork materials " data-auth="solo" data-text="materialización de la disonancia  kaolin, páramo and extraction in santander caolín, páramo y extracción en santander 2026 páramo de almorzadero and cachirí, santander">
+        <div class="wk-img"><canvas class="strata" data-seed="materializacion-de-la-disonancia" aria-hidden="true"></canvas>
+          <span class="wk-tag">[ <span data-l="en">Material fieldwork</span><span data-l="es">Trabajo de campo material</span> ]</span></div>
+        <div class="wk-txt">
+          <div class="wk-meta"><span class="wk-n"></span><span>2026</span><span><i class="dot dot-tangible"></i></span><span><span data-l="en">Solo</span><span data-l="es">Individual</span></span></div>
+          <h2>Materialización de la Disonancia</h2>
+          <p><span data-l="en">Kaolin from Páramo de Almorzadero, Santander, and the extractive conflict it carries.</span><span data-l="es">Caolín del páramo de Almorzadero, Santander, y el conflicto extractivo que carga.</span> <em>● <span data-l="en">Under construction</span><span data-l="es">En construcción</span></em></p>
+          <span class="wk-go">→</span>
+        </div>
+      </a>
+    
+    </div>
+  </div>
+  <p class="empty" id="empty" hidden><span data-l="en">Nothing here yet.</span><span data-l="es">Todavía no hay nada aquí.</span></p>
+</div>
+
+</main>
+<footer class="foot">
+  <span>© 2026 Paula Ojeda · <span data-l="en">Bogotá and Santander, Colombia</span><span data-l="es">Bogotá y Santander, Colombia</span></span>
+  <span><a href="mailto:mariapaulaojedagomez@gmail.com">mariapaulaojedagomez@gmail.com</a> · <a href="https://www.behance.net/PauOjedaG">Behance</a> · <a href="https://www.linkedin.com/in/paula-ojeda-962331361/">LinkedIn</a> · <a href="https://github.com/pau-oj">GitHub</a> · <a href="https://www.instagram.com/bubblegum_pau">Instagram</a></span>
+</footer>
+<script src="../assets/js/field.js"></script>
+<script src="../assets/js/gen.js"></script>
+<script src="../assets/js/v3.js"></script>
+</body>
+</html>

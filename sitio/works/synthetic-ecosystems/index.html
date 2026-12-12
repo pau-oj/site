@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){var l,d=document.documentElement;try{l=localStorage.getItem("lang")}catch(e){}var q=new URLSearchParams(location.search).get("lang");if(q==="es"||q==="en")l=q;if(!l)l=(navigator.language||"").slice(0,2)==="es"?"es":"en";d.setAttribute("data-lang",l);d.lang=l})()</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synthetic Ecosystems · Paula Ojeda</title>
+<meta name="description" content="Reactive artificial flowers, LED butterflies and generated animal calls: a future with only artificial nature.">
+
+<link rel="canonical" href="https://pau-oj.github.io/works/synthetic-ecosystems/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Paula Ojeda">
+<meta property="og:title" content="Synthetic Ecosystems · Paula Ojeda">
+<meta property="og:description" content="Reactive artificial flowers, LED butterflies and generated animal calls: a future with only artificial nature.">
+<meta property="og:url" content="https://pau-oj.github.io/works/synthetic-ecosystems/">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="es_CO">
+<meta property="og:image" content="https://pau-oj.github.io/assets/projects/synthetic-ecosystems/ecosistemas-01-mariposa-luz.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Paula Ojeda">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23f4f5f7'/><polygon points='16,3 20,12 30,13 22,19 25,29 16,23 7,29 10,19 2,13 12,12' fill='%23cc4422'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/v3.css">
+
+</head>
+<body class="inner work" data-zone="0" data-seed="20">
+<a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="es">Saltar al contenido</span></a>
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+<header class="bar">
+  <a class="bar-name" href="../../index.html">Paula Ojeda<span><span data-l="en">Artist, designer & researcher</span><span data-l="es">Artista, diseñadora e investigadora</span></span></a>
+  <div class="bar-read" aria-hidden="true"><span id="r-zone">PÁRAMO</span> · <span id="r-alt">3200</span> m · <span id="r-fric">0.00</span> fr</div>
+  <nav class="bar-nav" aria-label="Main">
+    <a href="../../works/index.html" aria-current="page"><span data-l="en">Works</span><span data-l="es">Obras</span></a>
+    <a href="../../about/index.html" ><span data-l="en">About</span><span data-l="es">Sobre mí</span></a>
+    <button class="langbtn" id="langbtn" type="button"><span data-l="en" lang="es">ES</span><span data-l="es" lang="en">EN</span></button>
+  </nav>
+</header>
+
+<main id="main">
+
+
+<svg class="defs" aria-hidden="true" width="0" height="0"><filter id="disp"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.03" numOctaves="2" seed="20"><animate attributeName="baseFrequency" dur="9s" values="0.008 0.03;0.012 0.06;0.008 0.03" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<article class="work-page">
+  <header class="w-head">
+    <a class="w-back" href="../../works/index.html">← <span data-l="en">Works</span><span data-l="es">Obras</span></a>
+    <div class="w-meta">
+      <div><span><span data-l="en">Year</span><span data-l="es">Año</span></span>2024 · Bogotá</div>
+      <div><span><span data-l="en">Context</span><span data-l="es">Contexto</span></span><span data-l="en">Bio-mimicry</span><span data-l="es">Biomímesis</span></div>
+      <div><span><span data-l="en">My role</span><span data-l="es">Mi rol</span></span><span data-l="en">Team</span><span data-l="es">Colectiva</span></div>
+      <div><span><span data-l="en">Medium</span><span data-l="es">Medio</span></span>Electronics, Sound, Installation, Arduino</div>
+    </div>
+    <h1 class="w-title"><span data-l="en">Synthetic Ecosystems</span><span data-l="es">Ecosistemas sintéticos</span></h1>
+    <p class="w-q"><span data-l="en">If nature only survives as a machine, what does it feel like to stand in it?</span><span data-l="es">Si la naturaleza solo sobrevive como máquina, ¿qué se siente estar dentro de ella?</span></p>
+    
+  </header>
+
+  <figure class="w-media">
+    <img class="disp" src="../../assets/projects/synthetic-ecosystems/ecosistemas-01-mariposa-luz.jpg" alt="Synthetic Ecosystems">
+  </figure>
+
+  
+  <section class="w-flow" aria-label="How it works">
+    <h2><span data-l="en">How it works</span><span data-l="es">Cómo funciona</span></h2>
+    <ol><li><span>01 · <span data-l="en">Visuals</span><span data-l="es">Visual</span></span><strong><span data-l="en">LED butterflies</span><span data-l="es">Mariposas LED</span></strong><em><span data-l="en">light hoses at biological flutter rates</span><span data-l="es">mangueras de luz al ritmo del aleteo</span></em></li><li><span>02 · Audio</span><strong><span data-l="en">Algorithmic fauna</span><span data-l="es">Fauna algorítmica</span></strong><em><span data-l="en">animal calls generated in code</span><span data-l="es">cantos de animales generados en código</span></em></li><li><span>03 · <span data-l="en">Interaction</span><span data-l="es">Interacción</span></span><strong><span data-l="en">Proximity sensors</span><span data-l="es">Sensores de proximidad</span></strong><em><span data-l="en">flowers change state when approached</span><span data-l="es">las flores cambian de estado cuando alguien se acerca</span></em></li></ol>
+  </section>
+  
+
+  <div class="w-body">
+    <div class="prose"><div data-l="en"><p>A mini forest built from three connected systems acting as one organism: flowers programmed to react to human proximity, LED butterflies pulsing in algorithmic rhythms, and a soundscape of computer-generated animal calls. It imagines a future in which only artificial nature remains.</p>
+
+<p><em>Check the year and your role here.</em></p>
+
+</div><div data-l="es">
+
+<p>Un mini bosque hecho de tres sistemas conectados que actúan como un solo organismo: flores programadas para reaccionar a la cercanía humana, mariposas LED que pulsan con ritmos algorítmicos y un paisaje sonoro de cantos de animales generados por computador. Imagina un futuro en el que solo queda naturaleza artificial.</p>
+
+<p><em>Revisa aquí el año y tu rol.</em></p>
+</div></div>
+    <aside class="w-side">
+      
+      <h3><span data-l="en">Materials</span><span data-l="es">Materiales</span></h3>
+      <ul class="w-mats"><li><a href="../../works/index.html?mat=artificial-flowers"><span data-l="en">Artificial flowers</span><span data-l="es">Flores artificiales</span></a></li><li><a href="../../works/index.html?mat=led">LED</a></li><li><a href="../../works/index.html?mat=sensors"><span data-l="en">Sensors</span><span data-l="es">Sensores</span></a></li></ul>
+      
+      
+      <h3><span data-l="en">Where it went</span><span data-l="es">A dónde llegó</span></h3>
+      <ul class="outs"><li><span>2024</span><a href="https://www.behance.net/gallery/238969975/ARTIFICIAL-NATURE"><span data-l="en">Project on Behance (Artificial Nature)</span><span data-l="es">Proyecto en Behance (Artificial Nature)</span></a></li></ul>
+      
+      
+    </aside>
+  </div>
+
+  
+
+  
+
+  
+
+  
+
+  
+  <section class="w-sec">
+    <h2><span data-l="en">Field documentation</span><span data-l="es">Documentación</span></h2>
+    <div class="gal"><figure><img src="../../assets/projects/synthetic-ecosystems/ecosistemas-02-flores-led.jpg" alt="LED flowers and a light-hose butterfly in the dark." loading="lazy"><figcaption><span data-l="en">LED flowers and a light-hose butterfly in the dark.</span><span data-l="es">Flores LED y una mariposa de manguera de luz en la oscuridad.</span></figcaption></figure></div>
+  </section>
+  
+
+  <nav class="w-pager" aria-label="More works">
+    <a href="../../works/huesped-errante/index.html"><small><span data-l="en">Earlier</span><span data-l="es">Anterior</span></small>Huésped Errante</a>
+    <a class="nx" href="../../works/traces-of-the-imperceptible/index.html"><small><span data-l="en">Later</span><span data-l="es">Siguiente</span></small><span data-l="en">Traces of the Imperceptible</span><span data-l="es">Trazos de lo Imperceptible</span></a>
+  </nav>
+</article>
+
+</main>
+<footer class="foot">
+  <span>© 2026 Paula Ojeda · <span data-l="en">Bogotá and Santander, Colombia</span><span data-l="es">Bogotá y Santander, Colombia</span></span>
+  <span><a href="mailto:mariapaulaojedagomez@gmail.com">mariapaulaojedagomez@gmail.com</a> · <a href="https://www.behance.net/PauOjedaG">Behance</a> · <a href="https://www.linkedin.com/in/paula-ojeda-962331361/">LinkedIn</a> · <a href="https://github.com/pau-oj">GitHub</a> · <a href="https://www.instagram.com/bubblegum_pau">Instagram</a></span>
+</footer>
+<script src="../../assets/js/field.js"></script>
+<script src="../../assets/js/gen.js"></script>
+<script src="../../assets/js/v3.js"></script>
+</body>
+</html>

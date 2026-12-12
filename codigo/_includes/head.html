@@ -1,0 +1,20 @@
+<script>(function(){var l,d=document.documentElement;try{l=localStorage.getItem("lang")}catch(e){}var q=new URLSearchParams(location.search).get("lang");if(q==="es"||q==="en")l=q;if(!l)l=(navigator.language||"").slice(0,2)==="es"?"es":"en";d.setAttribute("data-lang",l);d.lang=l})()</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.summary | default: site.description | strip_newlines | escape }}">
+{% assign og_desc = page.summary | default: site.description | strip_newlines | escape %}{% assign og_img = page.cover | default: site.og_image %}
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:type" content="{% if page.collection == 'projects' %}article{% else %}website{% endif %}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{% if page.title and page.url != '/' %}{{ page.title | escape }} · {% endif %}{{ site.title }}">
+<meta property="og:description" content="{{ og_desc }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="es_CO">
+{% if og_img and og_img != "" %}<meta property="og:image" content="{{ og_img | absolute_url }}"><meta name="twitter:card" content="summary_large_image">{% else %}<meta name="twitter:card" content="summary">{% endif %}
+<meta name="author" content="{{ site.title }}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23f4f5f7'/><polygon points='16,3 20,12 30,13 22,19 25,29 16,23 7,29 10,19 2,13 12,12' fill='%23cc4422'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/v3.css' | relative_url }}">

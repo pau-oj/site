@@ -1,0 +1,7 @@
+# Familias de materiales: nombre, color en la red del inicio.
+- { id: earth, en: "Earth", es: "Tierra", color: "#a8552f" }
+- { id: fibre, en: "Fibre & surface", es: "Fibras y superficies", color: "#a38a4c" }
+- { id: colour, en: "Colour", es: "Color", color: "#c9b600" }
+- { id: electronic, en: "Electronics & sensing", es: "Electrónica y sensores", color: "#2c6e9b" }
+- { id: data, en: "Data", es: "Datos", color: "#6a6f78" }
+- { id: found, en: "Found objects", es: "Objetos encontrados", color: "#8b5a9e" }

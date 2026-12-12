@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){var l,d=document.documentElement;try{l=localStorage.getItem("lang")}catch(e){}var q=new URLSearchParams(location.search).get("lang");if(q==="es"||q==="en")l=q;if(!l)l=(navigator.language||"").slice(0,2)==="es"?"es":"en";d.setAttribute("data-lang",l);d.lang=l})()</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centinela · Paula Ojeda</title>
+<meta name="description" content="An installation that makes algorithmic discrimination visible. Exhibited at Pabellón, 2026.">
+
+<link rel="canonical" href="https://pau-oj.github.io/works/centinela/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Paula Ojeda">
+<meta property="og:title" content="Centinela · Paula Ojeda">
+<meta property="og:description" content="An installation that makes algorithmic discrimination visible. Exhibited at Pabellón, 2026.">
+<meta property="og:url" content="https://pau-oj.github.io/works/centinela/">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="es_CO">
+<meta property="og:image" content="https://pau-oj.github.io/assets/projects/centinela/centinela-01-proyeccion.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Paula Ojeda">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23f4f5f7'/><polygon points='16,3 20,12 30,13 22,19 25,29 16,23 7,29 10,19 2,13 12,12' fill='%23cc4422'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/v3.css">
+
+</head>
+<body class="inner work" data-zone="0" data-seed="9">
+<a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="es">Saltar al contenido</span></a>
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+<header class="bar">
+  <a class="bar-name" href="../../index.html">Paula Ojeda<span><span data-l="en">Artist, designer & researcher</span><span data-l="es">Artista, diseñadora e investigadora</span></span></a>
+  <div class="bar-read" aria-hidden="true"><span id="r-zone">PÁRAMO</span> · <span id="r-alt">3200</span> m · <span id="r-fric">0.00</span> fr</div>
+  <nav class="bar-nav" aria-label="Main">
+    <a href="../../works/index.html" aria-current="page"><span data-l="en">Works</span><span data-l="es">Obras</span></a>
+    <a href="../../about/index.html" ><span data-l="en">About</span><span data-l="es">Sobre mí</span></a>
+    <button class="langbtn" id="langbtn" type="button"><span data-l="en" lang="es">ES</span><span data-l="es" lang="en">EN</span></button>
+  </nav>
+</header>
+
+<main id="main">
+
+
+<svg class="defs" aria-hidden="true" width="0" height="0"><filter id="disp"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.03" numOctaves="2" seed="9"><animate attributeName="baseFrequency" dur="9s" values="0.008 0.03;0.012 0.06;0.008 0.03" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<article class="work-page">
+  <header class="w-head">
+    <a class="w-back" href="../../works/index.html">← <span data-l="en">Works</span><span data-l="es">Obras</span></a>
+    <div class="w-meta">
+      <div><span><span data-l="en">Year</span><span data-l="es">Año</span></span>2026 · Bogotá</div>
+      <div><span><span data-l="en">Context</span><span data-l="es">Contexto</span></span><span data-l="en">Funded by the Vicerrectoría de Investigación y Creación, Universidad de los Andes</span><span data-l="es">Financiada por la Vicerrectoría de Investigación y Creación, Universidad de los Andes</span></div>
+      <div><span><span data-l="en">My role</span><span data-l="es">Mi rol</span></span><span data-l="en">Collective; my role: researcher</span><span data-l="es">Colectiva; mi rol: investigadora</span></div>
+      <div><span><span data-l="en">Medium</span><span data-l="es">Medio</span></span>Machine learning, Installation, Code, Projection</div>
+    </div>
+    <h1 class="w-title">Centinela</h1>
+    <p class="w-q"><span data-l="en">What does a computer vision system see when it looks at us, and whom does it fail to see?</span><span data-l="es">¿Qué ve un sistema de visión por computador cuando nos mira, y a quién no logra ver?</span></p>
+    <span class="w-status">● <span data-l="en">Paper in progress</span><span data-l="es">Artículo en preparación</span></span>
+  </header>
+
+  <figure class="w-media">
+    <img class="disp" src="../../assets/projects/centinela/centinela-01-proyeccion.jpg" alt="Centinela">
+  </figure>
+
+  
+  <section class="w-flow" aria-label="How it works">
+    <h2><span data-l="en">How it works</span><span data-l="es">Cómo funciona</span></h2>
+    <ol><li><span>01 · <span data-l="en">Input</span><span data-l="es">Entrada</span></span><strong><span data-l="en">Webcam</span><span data-l="es">Cámara web</span></strong><em><span data-l="en">the visitor walks in following the floor arrows (SIGA)</span><span data-l="es">el visitante entra siguiendo las flechas del piso (SIGA)</span></em></li><li><span>02 · <span data-l="en">Process</span><span data-l="es">Proceso</span></span><strong><span data-l="en">Object detection</span><span data-l="es">Detección de objetos</span></strong><em><span data-l="en">a vision model sorts the body into 16 classes, from PERSON to HORSE</span><span data-l="es">un modelo de visión clasifica el cuerpo en 16 clases, de PERSONA a CABALLO</span></em></li><li><span>03 · <span data-l="en">Output</span><span data-l="es">Salida</span></span><strong><span data-l="en">What the machine sees</span><span data-l="es">Lo que ve la máquina</span></strong><em><span data-l="en">a pixelated body projected on fabric under a surveillance eye; TouchDesigner, MIDI controller and OSC</span><span data-l="es">un cuerpo pixelado proyectado sobre tela bajo un ojo de vigilancia; TouchDesigner, controlador MIDI y OSC</span></em></li></ol>
+  </section>
+  
+
+  <div class="w-body">
+    <div class="prose"><div data-l="en"><p><em>Centinela</em> is a collective installation that uses machine learning and computer vision to make algorithmic discrimination visible from a Global South perspective. It was developed in the Creative Computing Lab at Universidad de los Andes with artist Paolo Almario, whose platform Dyscrimina audits bias, and the Ubchihica network in Québec.</p>
+
+<p>The installation was exhibited at Pabellón in 2026. A research paper on the project is in preparation.</p>
+
+<!-- PENDIENTE: agrega qué construiste tú, el dataset, el modelo, cómo se encuentra el público con el sistema y fotos de Pabellón. -->
+
+</div><div data-l="es">
+
+<p><em>Centinela</em> es una instalación colectiva que usa aprendizaje automático y visión por computador para hacer visible la discriminación algorítmica desde una perspectiva del Sur Global. Se desarrolló en el Laboratorio de Computación Creativa de la Universidad de los Andes con el artista Paolo Almario, cuya plataforma Dyscrimina audita sesgos, y la red Ubchihica de Québec.</p>
+
+<p>La instalación se exhibió en Pabellón en 2026. Hay un artículo de investigación sobre el proyecto en preparación.</p>
+</div></div>
+    <aside class="w-side">
+      
+      <h3><span data-l="en">Materials</span><span data-l="es">Materiales</span></h3>
+      <ul class="w-mats"><li><a href="../../works/index.html?mat=data"><span data-l="en">Data</span><span data-l="es">Datos</span></a></li></ul>
+      
+      
+      <h3><span data-l="en">Where it went</span><span data-l="es">A dónde llegó</span></h3>
+      <ul class="outs"><li><span>2026</span>Pabellón</li><li><span>2027</span><span data-l="en">Research paper (in preparation)</span><span data-l="es">Artículo de investigación (en preparación)</span></li></ul>
+      
+      
+      <h3><span data-l="en">Research team & roles</span><span data-l="es">Equipo y roles</span></h3>
+      <p class="team"><span data-l="en">Paolo Almario (Dyscrimina), Ubchihica network (Québec), Semillero de Computación Creativa, Universidad de los Andes</span><span data-l="es">Paolo Almario (Dyscrimina), red Ubchihica (Québec), Semillero de Computación Creativa, Universidad de los Andes</span></p>
+      
+    </aside>
+  </div>
+
+  
+
+  
+
+  
+
+  
+
+  
+  <section class="w-sec">
+    <h2><span data-l="en">Field documentation</span><span data-l="es">Documentación</span></h2>
+    <div class="gal"><figure><img src="../../assets/projects/centinela/centinela-02-cuerpo-pixelado.jpg" alt="The body, pixelated and labelled by the model." loading="lazy"><figcaption><span data-l="en">The body, pixelated and labelled by the model.</span><span data-l="es">El cuerpo, pixelado y etiquetado por el modelo.</span></figcaption></figure><figure><img src="../../assets/projects/centinela/centinela-03-siga.jpg" alt="SIGA: the floor tells the visitor where to stand." loading="lazy"><figcaption><span data-l="en">SIGA: the floor tells the visitor where to stand.</span><span data-l="es">SIGA: el piso le dice al visitante dónde pararse.</span></figcaption></figure><figure><img src="../../assets/projects/centinela/centinela-04-sujeto.jpg" alt="The projection on fabric, Pabellón 2026." loading="lazy"><figcaption><span data-l="en">The projection on fabric, Pabellón 2026.</span><span data-l="es">La proyección sobre tela, Pabellón 2026.</span></figcaption></figure><figure><img src="../../assets/projects/centinela/centinela-05-interfaz-touchdesigner.jpg" alt="Operator interface: ESPERANDO SUJETO, 16 object classes, MIDI pads." loading="lazy"><figcaption><span data-l="en">Operator interface: ESPERANDO SUJETO, 16 object classes, MIDI pads.</span><span data-l="es">Interfaz de operación: ESPERANDO SUJETO, 16 clases de objetos, pads MIDI.</span></figcaption></figure></div>
+  </section>
+  
+
+  <nav class="w-pager" aria-label="More works">
+    <a href="../../works/social-body/index.html"><small><span data-l="en">Earlier</span><span data-l="es">Anterior</span></small><span data-l="en">Social Body</span><span data-l="es">Persona Social</span></a>
+    <a class="nx" href="../../works/endangered-flowers/index.html"><small><span data-l="en">Later</span><span data-l="es">Siguiente</span></small><span data-l="en">Endangered Flowers</span><span data-l="es">Flores en vía de extinción</span></a>
+  </nav>
+</article>
+
+</main>
+<footer class="foot">
+  <span>© 2026 Paula Ojeda · <span data-l="en">Bogotá and Santander, Colombia</span><span data-l="es">Bogotá y Santander, Colombia</span></span>
+  <span><a href="mailto:mariapaulaojedagomez@gmail.com">mariapaulaojedagomez@gmail.com</a> · <a href="https://www.behance.net/PauOjedaG">Behance</a> · <a href="https://www.linkedin.com/in/paula-ojeda-962331361/">LinkedIn</a> · <a href="https://github.com/pau-oj">GitHub</a> · <a href="https://www.instagram.com/bubblegum_pau">Instagram</a></span>
+</footer>
+<script src="../../assets/js/field.js"></script>
+<script src="../../assets/js/gen.js"></script>
+<script src="../../assets/js/v3.js"></script>
+</body>
+</html>

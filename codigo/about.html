@@ -1,0 +1,74 @@
+---
+layout: default
+title: About
+permalink: /about/
+---
+{% assign cv = site.data.cv %}
+<div class="page-wrap"><div class="about-container">
+  <h1 class="page-title">{% include t.html k="about_title" %}</h1>
+  <div class="about-layout">
+    <div class="bio-column">
+      <!-- Tu bio: inglés en el primer párrafo, español en el segundo. -->
+      <p class="bio-text" data-l="en">I define myself as a critical technologist navigating the tension between <span class="bio-highlight">high-fidelity engineering and the low-fidelity reality of the Global South.</span> My work does not seek to "solve" problems through accelerationism, but to stay with the trouble, using code, circuits, and biology to visualize the invisible frictions of territory.</p>
+      <p class="bio-text" data-l="es">Me defino como una tecnóloga crítica que navega la tensión entre <span class="bio-highlight">la ingeniería de alta fidelidad y la realidad de baja fidelidad del Sur Global.</span> Mi trabajo no busca "resolver" problemas desde el aceleracionismo, sino quedarse con el problema, usando código, circuitos y biología para visualizar las fricciones invisibles del territorio.</p>
+      <p class="bio-text" data-l="en" style="font-size:1.15rem">I come from a landscape of extreme contrast: family roots in the Colombian countryside of Santander, a life in the friction of Bogotá.</p>
+      <p class="bio-text" data-l="es" style="font-size:1.15rem">Vengo de un paisaje de contraste extremo: raíces familiares en el campo santandereano, una vida en la fricción de Bogotá.</p>
+      <div class="philosophy-box">
+        <h4><span data-l="en">CORE INQUIRIES</span><span data-l="es">PREGUNTAS CENTRALES</span></h4>
+        <p data-l="en"><strong>01. Pluriversal Tech:</strong> How can we design technologies that embrace multiple worlds?</p>
+        <p data-l="es"><strong>01. Tecnología pluriversal:</strong> ¿Cómo diseñar tecnologías que abracen múltiples mundos?</p>
+        <p data-l="en"><strong>02. Material Agency:</strong> Moving beyond "using" tools to "collaborating" with matter.</p>
+        <p data-l="es"><strong>02. Agencia material:</strong> Pasar de "usar" herramientas a "colaborar" con la materia.</p>
+        <p data-l="en"><strong>03. Public Pedagogy:</strong> The street as a classroom; the artifact as a teacher.</p>
+        <p data-l="es"><strong>03. Pedagogía pública:</strong> La calle como aula; el artefacto como maestro.</p>
+      </div>
+      {% assign pdf = site.static_files | where: "path", "/assets/cv/paula-ojeda-cv.pdf" | first %}
+      <p><a class="btn-download" href="{{ '/portfolio/' | relative_url }}">{% include t.html k="print_btn" %} →</a></p>
+      {% if pdf %}<a class="btn-download" href="{{ '/assets/cv/paula-ojeda-cv.pdf' | relative_url }}">{% include t.html k="cv_download" %}</a>{% endif %}
+    </div>
+
+    <div class="cv-column">
+      {% assign groups = "research:education|research|publications,work:exhibitions|awards,practice:practice|teaching|leadership|skills" | split: "," %}
+      {% for gr in groups %}{% assign gp = gr | split: ":" %}{% assign gk = "cv_g_" | append: gp[0] %}
+      <div class="cv-group">
+        <h2 class="cv-g">{% include t.html k=gk %}</h2>
+        {% assign keys = gp[1] | split: "|" %}
+        {% for key in keys %}{% assign tk = "cv_" | append: key %}
+          {% if key == "practice" %}{% assign items = site.data.practice %}{% else %}{% assign items = cv[key] %}{% endif %}
+          {% if items %}
+          <section class="cv-section">
+            <h3 class="cv-header">{% include t.html k=tk %}</h3>
+            {% for i in items %}
+            <div class="cv-item">
+              <div class="cv-date">{% include bi.html en=i.when es=i.when_es %}</div>
+              <div>
+                {% if key == "practice" %}
+                  <div class="cv-role">{% include bi.html en=i.role es=i.role_es %}, {% include bi.html en=i.name es=i.name_es %}</div>
+                  <div class="cv-desc">{% include bi.html en=i.text es=i.text_es %}</div>
+                {% else %}
+                  <div class="cv-role">{% include bi.html en=i.what es=i.what_es %}</div>
+                  {% if i.note %}<div class="cv-desc">{% include bi.html en=i.note es=i.note_es %}</div>{% endif %}
+                {% endif %}
+              </div>
+            </div>
+            {% endfor %}
+          </section>
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div class="contact-footer">
+    <div class="contact-info">
+      <h4>{% include t.html k="contact" %}</h4>
+      {{ site.title }}<br>{% include t.html k="location" %}<br>
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </div>
+    <div class="contact-info">
+      <h4>{% include t.html k="connect" %}</h4>
+      {% for l in site.links %}<a href="{{ l.url }}">{{ l.name }} ↗</a><br>{% endfor %}
+    </div>
+  </div>
+</div></div>

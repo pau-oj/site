@@ -1,0 +1,95 @@
+---
+layout: default
+---
+{% assign all = site.projects | sort: "year" %}
+{% for p in all %}{% if p.url == page.url %}{% assign idx = forloop.index %}{% assign pi = forloop.index0 | minus: 1 %}{% assign prevp = all[pi] %}{% assign nextp = all[forloop.index] %}{% endif %}{% endfor %}
+<svg class="defs" aria-hidden="true" width="0" height="0"><filter id="disp"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.03" numOctaves="2" seed="{{ page.title | size }}"><animate attributeName="baseFrequency" dur="9s" values="0.008 0.03;0.012 0.06;0.008 0.03" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<article class="work-page">
+  <header class="w-head">
+    <a class="w-back" href="{{ '/works/' | relative_url }}">← {% include t.html k="works_page" %}</a>
+    <div class="w-meta">
+      <div><span>{% include t.html k="year" %}</span>{{ page.year }} · {{ page.place }}</div>
+      <div><span>{% include t.html k="context" %}</span>{% if page.context and page.context != "" %}{% include bi.html en=page.context es=page.context_es %}{% else %}{% include bi.html en=page.tag es=page.tag_es %}{% endif %}</div>
+      <div><span>{% if page.solo %}{% include t.html k="authorship" %}{% else %}{% include t.html k="my_role" %}{% endif %}</span>{% include bi.html en=page.role es=page.role_es %}</div>
+      <div><span>{% include t.html k="col_medium" %}</span>{{ page.media | join: ", " }}</div>
+    </div>
+    <h1 class="w-title">{% include bi.html en=page.title es=page.title_es %}</h1>
+    <p class="w-q">{% if page.question and page.question != "" %}{% include bi.html en=page.question es=page.question_es %}{% else %}{% include bi.html en=page.summary es=page.summary_es %}{% endif %}</p>
+    {% if page.status and page.status != "" %}<span class="w-status">● {% include bi.html en=page.status es=page.status_es %}</span>{% endif %}
+  </header>
+
+  <figure class="w-media">
+    {% if page.cover_clip and page.cover_clip != "" %}<video class="disp" src="{{ page.cover_clip | relative_url }}" poster="{{ page.cover | relative_url }}" autoplay muted loop playsinline preload="metadata" aria-label="{{ page.title | escape }}"></video>{% elsif page.cover and page.cover != "" %}<img class="disp" src="{{ page.cover | relative_url }}" alt="{{ page.title | escape }}">{% else %}<canvas class="strata" data-seed="{{ page.slug }}" aria-hidden="true"></canvas>{% endif %}
+  </figure>
+
+  {% if page.system %}
+  <section class="w-flow" aria-label="How it works">
+    <h2>{% include t.html k="how" %}</h2>
+    <ol>{% for s in page.system %}<li><span>{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }} · {% include bi.html en=s.label es=s.label_es %}</span><strong>{% include bi.html en=s.title es=s.title_es %}</strong><em>{% include bi.html en=s.note es=s.note_es %}</em></li>{% endfor %}</ol>
+  </section>
+  {% endif %}
+
+  <div class="w-body">
+    <div class="prose">{% include body.html html=content %}</div>
+    <aside class="w-side">
+      {% if page.materials %}{% assign MAT = site.data.materials %}
+      <h3>{% include t.html k="materials_h" %}</h3>
+      <ul class="w-mats">{% for m in page.materials %}{% assign mm = MAT[m] %}<li><a href="{{ '/works/' | relative_url }}?mat={{ m }}">{% include bi.html en=mm.en es=mm.es %}</a></li>{% endfor %}</ul>
+      {% endif %}
+      {% if page.outputs %}
+      <h3>{% include t.html k="went" %}</h3>
+      <ul class="outs">{% for o in page.outputs %}<li><span>{% include bi.html en=o.when es=o.when_es %}</span>{% if o.url and o.url != "" %}<a href="{{ o.url }}">{% include bi.html en=o.what es=o.what_es %}</a>{% else %}{% include bi.html en=o.what es=o.what_es %}{% endif %}</li>{% endfor %}</ul>
+      {% endif %}
+      {% if page.team and page.team != "" %}
+      <h3>{% include t.html k="team" %}</h3>
+      <p class="team">{% include bi.html en=page.team es=page.team_es %}</p>
+      {% endif %}
+    </aside>
+  </div>
+
+  {% if page.sketch and page.sketch != "" %}
+  <section class="w-sec w-sketch">
+    <h2>{% include bi.html en="Try it: live p5.js sketch" es="Pruébalo: sketch en vivo de p5.js" %}</h2>
+    <div class="w-live"><iframe src="{{ page.sketch }}" title="p5.js: {{ page.title | escape }}" loading="lazy"></iframe></div>
+    <p class="w-live-note"><a href="{{ page.sketch }}" target="_blank" rel="noopener">{% include bi.html en="Open full screen ↗" es="Abrir en pantalla completa ↗" %}</a></p>
+  </section>
+  {% endif %}
+
+  {% if page.video and page.video != "" %}
+  <div class="w-video"><iframe src="https://www.youtube-nocookie.com/embed/{{ page.video }}?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist={{ page.video }}&amp;playsinline=1&amp;rel=0&amp;modestbranding=1" title="Video: {{ page.title | escape }}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  {% endif %}
+
+  {% if page.shorts %}
+  <section class="w-sec">
+    <h2>{% include bi.html en="Field clips" es="Clips de campo" %}</h2>
+    <div class="w-shorts">{% for v in page.shorts %}<div class="w-short"><iframe src="https://www.youtube-nocookie.com/embed/{{ v }}?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist={{ v }}&amp;playsinline=1&amp;rel=0&amp;modestbranding=1" title="{{ page.title | escape }} {{ forloop.index }}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  {% if page.process %}
+  <section class="w-sec">
+    <h2>{% include t.html k="process" %}</h2>
+    <ol class="proc">{% for st in page.process %}
+      <li><span class="k">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }} · {% include bi.html en=st.stage es=st.stage_es %}</span>
+        <strong>{% include bi.html en=st.title es=st.title_es %}</strong>
+        {% if st.note %}<p>{% include bi.html en=st.note es=st.note_es %}</p>{% endif %}
+        {% if st.failed %}<p class="fail"><span>{% include t.html k="failed" %}</span>{% include bi.html en=st.failed es=st.failed_es %}</p>{% endif %}
+        {% if st.decision %}<p class="dec"><span>{% include t.html k="decision" %}</span>{% include bi.html en=st.decision es=st.decision_es %}</p>{% endif %}
+        {% if st.img %}<img src="{{ st.img | relative_url }}" alt="" loading="lazy">{% endif %}
+      </li>{% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+
+  {% if page.gallery %}
+  <section class="w-sec">
+    <h2>{% include t.html k="documentation" %}</h2>
+    <div class="gal">{% for g in page.gallery %}<figure{% if g.clip %} class="clip"{% endif %}>{% if g.clip %}<video src="{{ g.clip | relative_url }}"{% if g.src %} poster="{{ g.src | relative_url }}"{% endif %} muted loop playsinline autoplay controls preload="metadata" aria-label="{{ g.caption | escape }}"></video>{% else %}<img src="{{ g.src | relative_url }}" alt="{{ g.caption | escape }}" loading="lazy">{% endif %}<figcaption>{% include bi.html en=g.caption es=g.caption_es %}</figcaption></figure>{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  <nav class="w-pager" aria-label="More works">
+    {% if idx > 1 %}<a href="{{ prevp.url | relative_url }}"><small>{% include t.html k="earlier" %}</small>{% include bi.html en=prevp.title es=prevp.title_es %}</a>{% else %}<span></span>{% endif %}
+    {% if nextp %}<a class="nx" href="{{ nextp.url | relative_url }}"><small>{% include t.html k="later" %}</small>{% include bi.html en=nextp.title es=nextp.title_es %}</a>{% else %}<span></span>{% endif %}
+  </nav>
+</article>

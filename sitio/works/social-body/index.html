@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){var l,d=document.documentElement;try{l=localStorage.getItem("lang")}catch(e){}var q=new URLSearchParams(location.search).get("lang");if(q==="es"||q==="en")l=q;if(!l)l=(navigator.language||"").slice(0,2)==="es"?"es":"en";d.setAttribute("data-lang",l);d.lang=l})()</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Body · Paula Ojeda</title>
+<meta name="description" content="An analog algorithm: dice decide the performers&#39; fear and boredom, and their movements become a mural.">
+
+<link rel="canonical" href="https://pau-oj.github.io/works/social-body/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Paula Ojeda">
+<meta property="og:title" content="Social Body · Paula Ojeda">
+<meta property="og:description" content="An analog algorithm: dice decide the performers&#39; fear and boredom, and their movements become a mural.">
+<meta property="og:url" content="https://pau-oj.github.io/works/social-body/">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="es_CO">
+<meta property="og:image" content="https://pau-oj.github.io/assets/projects/social-body/social-body-01-lienzo-proyectado.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Paula Ojeda">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23f4f5f7'/><polygon points='16,3 20,12 30,13 22,19 25,29 16,23 7,29 10,19 2,13 12,12' fill='%23cc4422'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/v3.css">
+
+</head>
+<body class="inner work" data-zone="0" data-seed="11">
+<a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="es">Saltar al contenido</span></a>
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+<header class="bar">
+  <a class="bar-name" href="../../index.html">Paula Ojeda<span><span data-l="en">Artist, designer & researcher</span><span data-l="es">Artista, diseñadora e investigadora</span></span></a>
+  <div class="bar-read" aria-hidden="true"><span id="r-zone">PÁRAMO</span> · <span id="r-alt">3200</span> m · <span id="r-fric">0.00</span> fr</div>
+  <nav class="bar-nav" aria-label="Main">
+    <a href="../../works/index.html" aria-current="page"><span data-l="en">Works</span><span data-l="es">Obras</span></a>
+    <a href="../../about/index.html" ><span data-l="en">About</span><span data-l="es">Sobre mí</span></a>
+    <button class="langbtn" id="langbtn" type="button"><span data-l="en" lang="es">ES</span><span data-l="es" lang="en">EN</span></button>
+  </nav>
+</header>
+
+<main id="main">
+
+
+<svg class="defs" aria-hidden="true" width="0" height="0"><filter id="disp"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.03" numOctaves="2" seed="11"><animate attributeName="baseFrequency" dur="9s" values="0.008 0.03;0.012 0.06;0.008 0.03" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<article class="work-page">
+  <header class="w-head">
+    <a class="w-back" href="../../works/index.html">← <span data-l="en">Works</span><span data-l="es">Obras</span></a>
+    <div class="w-meta">
+      <div><span><span data-l="en">Year</span><span data-l="es">Año</span></span>2025 · Bogotá</div>
+      <div><span><span data-l="en">Context</span><span data-l="es">Contexto</span></span><span data-l="en">Master's study BABEL, Universidad de los Andes</span><span data-l="es">Estudio de maestría BABEL, Universidad de los Andes</span></div>
+      <div><span><span data-l="en">My role</span><span data-l="es">Mi rol</span></span><span data-l="en">Team of six; co-creation and performance</span><span data-l="es">Equipo de seis; cocreación y performance</span></div>
+      <div><span><span data-l="en">Medium</span><span data-l="es">Medio</span></span>Performance, Painting</div>
+    </div>
+    <h1 class="w-title"><span data-l="en">Social Body</span><span data-l="es">Persona Social</span></h1>
+    <p class="w-q"><span data-l="en">What happens to a body governed by chance, the way an influencer governs followers?</span><span data-l="es">¿Qué le pasa a un cuerpo gobernado por el azar, como un influencer gobierna a sus seguidores?</span></p>
+    
+  </header>
+
+  <figure class="w-media">
+    <img class="disp" src="../../assets/projects/social-body/social-body-01-lienzo-proyectado.jpg" alt="Social Body">
+  </figure>
+
+  
+  <section class="w-flow" aria-label="How it works">
+    <h2><span data-l="en">How it works</span><span data-l="es">Cómo funciona</span></h2>
+    <ol><li><span>01 · <span data-l="en">Input</span><span data-l="es">Entrada</span></span><strong><span data-l="en">Dice</span><span data-l="es">Dados</span></strong><em><span data-l="en">chance sets the variables fear and boredom</span><span data-l="es">el azar define las variables miedo y aburrimiento</span></em></li><li><span>02 · <span data-l="en">Processing</span><span data-l="es">Procesamiento</span></span><strong><span data-l="en">Six performers</span><span data-l="es">Seis performers</span></strong><em><span data-l="en">human agents running the script</span><span data-l="es">agentes humanos que ejecutan el guion</span></em></li><li><span>03 · <span data-l="en">Output</span><span data-l="es">Salida</span></span><strong>Mural</strong><em><span data-l="en">paint as the trace of obedience</span><span data-l="es">la pintura como rastro de obediencia</span></em></li></ol>
+  </section>
+  
+
+  <div class="w-body">
+    <div class="prose"><div data-l="en"><p><em>Social Body</em> (Persona Social) translates the invisible mechanics of social media algorithms into a physical protocol, streamed live to class. Instead of code generating visuals, human agents executed a stochastic script.</p>
+
+<p>The social body is treated as a programmable entity subject to two inputs, fear and boredom, set by a roll of the dice. The rules were rigid and the output unpredictable. The final mural is not a painting but a trace of obedience to a random system.</p>
+
+</div><div data-l="es">
+
+<p><em>Persona Social</em> traduce la mecánica invisible de los algoritmos de redes sociales a un protocolo físico, transmitido en vivo a la clase. En lugar de código que genera visuales, agentes humanos ejecutaron un guion estocástico.</p>
+
+<p>El cuerpo social se trata como una entidad programable sujeta a dos entradas, miedo y aburrimiento, definidas al lanzar los dados. Las reglas eran rígidas y el resultado impredecible. El mural final no es una pintura sino el rastro de la obediencia a un sistema aleatorio.</p>
+</div></div>
+    <aside class="w-side">
+      
+      <h3><span data-l="en">Materials</span><span data-l="es">Materiales</span></h3>
+      <ul class="w-mats"><li><a href="../../works/index.html?mat=dice"><span data-l="en">Dice</span><span data-l="es">Dados</span></a></li><li><a href="../../works/index.html?mat=pigment"><span data-l="en">Pigment</span><span data-l="es">Pigmento</span></a></li></ul>
+      
+      
+      
+      <h3><span data-l="en">Research team & roles</span><span data-l="es">Equipo y roles</span></h3>
+      <p class="team">Nicoll Fonseca, Jazblady Ruiz Cifuentes, María Gabriela Torres Castro, Andrés Felipe Santofimio González, Ricardo Chaves, Paula Ojeda</p>
+      
+    </aside>
+  </div>
+
+  
+
+  
+  <div class="w-video"><iframe src="https://www.youtube-nocookie.com/embed/YsHuCJeTO3w?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=YsHuCJeTO3w&amp;playsinline=1&amp;rel=0&amp;modestbranding=1" title="Video: Social Body" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  
+
+  
+
+  
+
+  
+  <section class="w-sec">
+    <h2><span data-l="en">Field documentation</span><span data-l="es">Documentación</span></h2>
+    <div class="gal"><figure><img src="../../assets/projects/social-body/social-body-02-montaje.jpg" alt="Painting the mural during the performance." loading="lazy"><figcaption><span data-l="en">Painting the mural during the performance.</span><span data-l="es">Pintando el mural durante el performance.</span></figcaption></figure><figure><img src="../../assets/projects/social-body/social-body-03-equipo.jpg" alt="The six authors in front of the finished mural." loading="lazy"><figcaption><span data-l="en">The six authors in front of the finished mural.</span><span data-l="es">Los seis autores frente al mural terminado.</span></figcaption></figure></div>
+  </section>
+  
+
+  <nav class="w-pager" aria-label="More works">
+    <a href="../../works/limite/index.html"><small><span data-l="en">Earlier</span><span data-l="es">Anterior</span></small>Límite</a>
+    <a class="nx" href="../../works/centinela/index.html"><small><span data-l="en">Later</span><span data-l="es">Siguiente</span></small>Centinela</a>
+  </nav>
+</article>
+
+</main>
+<footer class="foot">
+  <span>© 2026 Paula Ojeda · <span data-l="en">Bogotá and Santander, Colombia</span><span data-l="es">Bogotá y Santander, Colombia</span></span>
+  <span><a href="mailto:mariapaulaojedagomez@gmail.com">mariapaulaojedagomez@gmail.com</a> · <a href="https://www.behance.net/PauOjedaG">Behance</a> · <a href="https://www.linkedin.com/in/paula-ojeda-962331361/">LinkedIn</a> · <a href="https://github.com/pau-oj">GitHub</a> · <a href="https://www.instagram.com/bubblegum_pau">Instagram</a></span>
+</footer>
+<script src="../../assets/js/field.js"></script>
+<script src="../../assets/js/gen.js"></script>
+<script src="../../assets/js/v3.js"></script>
+</body>
+</html>

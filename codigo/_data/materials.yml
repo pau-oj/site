@@ -1,0 +1,21 @@
+# Materiales para los filtros de Obras y el mapa de conexiones del inicio.
+# Clave: nombre en inglés y español, y familia (cat). Las familias están en _data/material_cats.yml
+# En cada obra: materials: [clay, fique]
+clay: { en: "Clay", es: "Arcilla", cat: earth }
+kaolin: { en: "Kaolin", es: "Caolín", cat: earth }
+ceramic: { en: "Ceramic", es: "Cerámica", cat: earth }
+fique: { en: "Fique", es: "Fique", cat: fibre }
+leather: { en: "Leather", es: "Cuero", cat: fibre }
+jacquard: { en: "Jacquard", es: "Jacquard", cat: fibre }
+textile: { en: "Textile", es: "Textil", cat: fibre }
+silk: { en: "Silk", es: "Seda", cat: fibre }
+paper: { en: "Paper", es: "Papel", cat: fibre }
+pigment: { en: "Pigment", es: "Pigmento", cat: colour }
+thermochromic: { en: "Thermochromic pigment", es: "Pigmento termocrómico", cat: colour }
+sensors: { en: "Sensors", es: "Sensores", cat: electronic }
+electronics: { en: "Electronics", es: "Electrónica", cat: electronic }
+led: { en: "LED", es: "LED", cat: electronic }
+data: { en: "Data", es: "Datos", cat: data }
+dice: { en: "Dice", es: "Dados", cat: found }
+dust: { en: "Dust", es: "Polvo", cat: found }
+artificial-flowers: { en: "Artificial flowers", es: "Flores artificiales", cat: found }

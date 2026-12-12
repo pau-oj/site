@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){var l,d=document.documentElement;try{l=localStorage.getItem("lang")}catch(e){}var q=new URLSearchParams(location.search).get("lang");if(q==="es"||q==="en")l=q;if(!l)l=(navigator.language||"").slice(0,2)==="es"?"es":"en";d.setAttribute("data-lang",l);d.lang=l})()</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huésped Errante · Paula Ojeda</title>
+<meta name="description" content="Aluminium, thermosensitive pigment and a circuit: two drawings that appear and vanish like a parasite.">
+
+<link rel="canonical" href="https://pau-oj.github.io/works/huesped-errante/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Paula Ojeda">
+<meta property="og:title" content="Huésped Errante · Paula Ojeda">
+<meta property="og:description" content="Aluminium, thermosensitive pigment and a circuit: two drawings that appear and vanish like a parasite.">
+<meta property="og:url" content="https://pau-oj.github.io/works/huesped-errante/">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="es_CO">
+<meta property="og:image" content="https://pau-oj.github.io/assets/projects/huesped-errante/huesped-01-dibujo-termico.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Paula Ojeda">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23f4f5f7'/><polygon points='16,3 20,12 30,13 22,19 25,29 16,23 7,29 10,19 2,13 12,12' fill='%23cc4422'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/v3.css">
+
+</head>
+<body class="inner work" data-zone="0" data-seed="15">
+<a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="es">Saltar al contenido</span></a>
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+<header class="bar">
+  <a class="bar-name" href="../../index.html">Paula Ojeda<span><span data-l="en">Artist, designer & researcher</span><span data-l="es">Artista, diseñadora e investigadora</span></span></a>
+  <div class="bar-read" aria-hidden="true"><span id="r-zone">PÁRAMO</span> · <span id="r-alt">3200</span> m · <span id="r-fric">0.00</span> fr</div>
+  <nav class="bar-nav" aria-label="Main">
+    <a href="../../works/index.html" aria-current="page"><span data-l="en">Works</span><span data-l="es">Obras</span></a>
+    <a href="../../about/index.html" ><span data-l="en">About</span><span data-l="es">Sobre mí</span></a>
+    <button class="langbtn" id="langbtn" type="button"><span data-l="en" lang="es">ES</span><span data-l="es" lang="en">EN</span></button>
+  </nav>
+</header>
+
+<main id="main">
+
+
+<svg class="defs" aria-hidden="true" width="0" height="0"><filter id="disp"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.03" numOctaves="2" seed="15"><animate attributeName="baseFrequency" dur="9s" values="0.008 0.03;0.012 0.06;0.008 0.03" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<article class="work-page">
+  <header class="w-head">
+    <a class="w-back" href="../../works/index.html">← <span data-l="en">Works</span><span data-l="es">Obras</span></a>
+    <div class="w-meta">
+      <div><span><span data-l="en">Year</span><span data-l="es">Año</span></span>2024 · Bogotá</div>
+      <div><span><span data-l="en">Context</span><span data-l="es">Contexto</span></span>CBU Arte y Ciencias, Universidad de los Andes, 2024-2</div>
+      <div><span><span data-l="en">My role</span><span data-l="es">Mi rol</span></span><span data-l="en">Team; my role: electronics design, prototyping and code</span><span data-l="es">Colectiva; mi rol: diseño electrónico, prototipado y código</span></div>
+      <div><span><span data-l="en">Medium</span><span data-l="es">Medio</span></span>Electronics, Sculpture, Code, Materials</div>
+    </div>
+    <h1 class="w-title">Huésped Errante</h1>
+    <p class="w-q"><span data-l="en">Can a surface behave like an intrusive thought: dormant, then spreading, then fading?</span><span data-l="es">¿Puede una superficie comportarse como un pensamiento intrusivo: dormida, luego expandiéndose, luego desvaneciéndose?</span></p>
+    
+  </header>
+
+  <figure class="w-media">
+    <img class="disp" src="../../assets/projects/huesped-errante/huesped-01-dibujo-termico.jpg" alt="Huésped Errante">
+  </figure>
+
+  
+  <section class="w-flow" aria-label="How it works">
+    <h2><span data-l="en">How it works</span><span data-l="es">Cómo funciona</span></h2>
+    <ol><li><span>01 · <span data-l="en">Chemistry</span><span data-l="es">Química</span></span><strong><span data-l="en">Leuco dye</span><span data-l="es">Pigmento leuco</span></strong><em><span data-l="en">custom mix that shifts grey to white at 31 °C</span><span data-l="es">mezcla propia que cambia de gris a blanco a 31 °C</span></em></li><li><span>02 · <span data-l="en">Circuit</span><span data-l="es">Circuito</span></span><strong><span data-l="en">Resistive heating</span><span data-l="es">Calentamiento resistivo</span></strong><em><span data-l="en">two 110 V resistors under an aluminium disc</span><span data-l="es">dos resistencias a 110 V bajo un disco de aluminio, controladas con relés</span></em></li><li><span>03 · <span data-l="en">Logic</span><span data-l="es">Lógica</span></span><strong>Arduino</strong><em><span data-l="en">two drawings appear and disappear in complementary 3-minute cycles</span><span data-l="es">dos dibujos aparecen y desaparecen en ciclos complementarios de 3 minutos</span></em></li></ol>
+  </section>
+  
+
+  <div class="w-body">
+    <div class="prose"><div data-l="en"><p><em>Huésped Errante</em> (Wandering Guest) is a living sculpture about the physical shape of intrusive thoughts. Its chemically responsive skin “breathes” in cycles of heat and cold: it stays dormant and invisible until heat makes it appear, bleaching the surface in mutating patterns before fading back into grey.</p>
+
+<h2 id="engineering-material-behaviour">Engineering material behaviour</h2>
+
+<p>The challenge was not changing colour but controlling <strong>hysteresis</strong>, the lag between heating and cooling. The circuit had to push 110 V through the resistors without burning the pigment layer.</p>
+
+<p>Unlike a pixel, this material has memory: heat dissipates slowly, so the image lingers like a ghost. Under the aluminium disc, two resistors are switched by relays from an Arduino. Two drawings appear and disappear in complementary three-minute cycles: while one blooms, the other fades, so the surface is never at rest.</p>
+
+</div><div data-l="es">
+
+<p><em>Huésped Errante</em> es una escultura viva sobre la forma física de los pensamientos intrusivos. Su piel químicamente sensible “respira” en ciclos de calor y frío: permanece dormida e invisible hasta que el calor la hace aparecer, blanqueando la superficie en patrones que mutan antes de volver al gris.</p>
+
+<h2 id="diseñar-el-comportamiento-del-material">Diseñar el comportamiento del material</h2>
+
+<p>El reto no era cambiar de color sino controlar la <strong>histéresis</strong>, el desfase entre calentar y enfriar. El circuito tenía que llevar 110 V por las resistencias sin quemar la capa de pigmento.</p>
+
+<p>A diferencia de un píxel, este material tiene memoria: el calor se disipa lento y la imagen se queda como un fantasma. Bajo el disco de aluminio, dos resistencias se activan con relés desde un Arduino. Dos dibujos aparecen y desaparecen en ciclos complementarios de tres minutos: mientras uno florece, el otro se apaga, y la superficie nunca está en reposo.</p>
+</div></div>
+    <aside class="w-side">
+      
+      <h3><span data-l="en">Materials</span><span data-l="es">Materiales</span></h3>
+      <ul class="w-mats"><li><a href="../../works/index.html?mat=thermochromic"><span data-l="en">Thermochromic pigment</span><span data-l="es">Pigmento termocrómico</span></a></li><li><a href="../../works/index.html?mat=electronics"><span data-l="en">Electronics</span><span data-l="es">Electrónica</span></a></li></ul>
+      
+      
+      
+      <h3><span data-l="en">Research team & roles</span><span data-l="es">Equipo y roles</span></h3>
+      <p class="team"><span data-l="en">Natalia Salamanca (material research), Carolina Rodríguez (fabrication), Melany Aponte (concept), Paula Ojeda</span><span data-l="es">Natalia Salamanca (investigación de materiales), Carolina Rodríguez (fabricación), Melany Aponte (concepto), Paula Ojeda</span></p>
+      
+    </aside>
+  </div>
+
+  
+
+  
+  <div class="w-video"><iframe src="https://www.youtube-nocookie.com/embed/r6FxHO6_pq8?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=r6FxHO6_pq8&amp;playsinline=1&amp;rel=0&amp;modestbranding=1" title="Video: Huésped Errante" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  
+
+  
+
+  
+  <section class="w-sec">
+    <h2><span data-l="en">Process & iterations</span><span data-l="es">Proceso e iteraciones</span></h2>
+    <ol class="proc">
+      <li><span class="k">01 · <span data-l="en">Research</span><span data-l="es">Investigación</span></span>
+        <strong><span data-l="en">Chemistry as a medium</span><span data-l="es">La química como medio</span></strong>
+        <p><span data-l="en">Starting from Adriana Marmorek's Máquinas Deseantes, we asked how principles of chemistry and physics change both the artwork and the viewer's experience.</span><span data-l="es">A partir de Máquinas Deseantes de Adriana Marmorek, preguntamos cómo los principios de la química y la física transforman la obra y la experiencia de quien la mira.</span></p>
+        
+        
+        
+      </li>
+      <li><span class="k">02 · <span data-l="en">Material test</span><span data-l="es">Prueba de material</span></span>
+        <strong><span data-l="en">Leuco pigment, three ways</span><span data-l="es">Pigmento leuco, de tres formas</span></strong>
+        <p><span data-l="en">Leuco dyes turn transparent when heated because the solvent loses density and separates the colour from the acid.</span><span data-l="es">Los pigmentos leuco se vuelven transparentes con el calor porque el solvente pierde densidad y separa el color del ácido.</span></p>
+        <p class="fail"><span><span data-l="en">What failed</span><span data-l="es">Qué falló</span></span><span data-l="en">Mixed into varnish, the pigment did not change colour at all.</span><span data-l="es">Mezclado en barniz, el pigmento no cambió de color.</span></p>
+        <p class="dec"><span><span data-l="en">Decision</span><span data-l="es">Decisión</span></span><span data-l="en">Use it dry and granular: it turns grey to white instead of transparent, which fit the idea of an infection better.</span><span data-l="es">Usarlo seco y granular: pasa de gris a blanco en vez de volverse transparente, lo que encajó mejor con la idea de infección.</span></p>
+        <img src="../../assets/projects/huesped-errante/huesped-proceso-03-prueba-calor.jpg" alt="" loading="lazy">
+      </li>
+      <li><span class="k">03 · <span data-l="en">Circuit</span><span data-l="es">Circuito</span></span>
+        <strong><span data-l="en">Heating wire drawn as the image</span><span data-l="es">El cable de calor dibuja la imagen</span></strong>
+        <p><span data-l="en">The heating wire was bent into each drawing and fixed under the aluminium disc; two resistors at 110 V, each on a relay controlled by an Arduino.</span><span data-l="es">El cable de calor se dobló con la forma de cada dibujo y se fijó bajo el disco de aluminio; dos resistencias a 110 V, cada una en un relé controlado por un Arduino.</span></p>
+        
+        
+        <img src="../../assets/projects/huesped-errante/huesped-proceso-01-resistencias.jpg" alt="" loading="lazy">
+      </li>
+      <li><span class="k">04 · <span data-l="en">Open questions</span><span data-l="es">Preguntas abiertas</span></span>
+        <strong><span data-l="en">What else can the pigment do?</span><span data-l="es">¿Qué más puede hacer el pigmento?</span></strong>
+        <p><span data-l="en">Dissolved in water or oil? Under ultraviolet light? The material still has room to be explored.</span><span data-l="es">¿Disuelto en agua o aceite? ¿Bajo luz ultravioleta? El material todavía tiene mucho por explorar.</span></p>
+        
+        
+        
+      </li>
+    </ol>
+  </section>
+  
+
+  
+  <section class="w-sec">
+    <h2><span data-l="en">Field documentation</span><span data-l="es">Documentación</span></h2>
+    <div class="gal"><figure><img src="../../assets/projects/huesped-errante/huesped-02-segundo-dibujo.jpg" alt="The second drawing appears as the first fades." loading="lazy"><figcaption><span data-l="en">The second drawing appears as the first fades.</span><span data-l="es">El segundo dibujo aparece mientras el primero se desvanece.</span></figcaption></figure><figure><img src="../../assets/projects/huesped-errante/huesped-03-pieza-en-reposo.jpg" alt="The piece at rest: the drawing is a faint memory in the grey." loading="lazy"><figcaption><span data-l="en">The piece at rest: the drawing is a faint memory in the grey.</span><span data-l="es">La pieza en reposo: el dibujo es un recuerdo tenue en el gris.</span></figcaption></figure><figure><img src="../../assets/projects/huesped-errante/huesped-04-pigmento-granular.jpg" alt="Granular thermochromic pigment, close up." loading="lazy"><figcaption><span data-l="en">Granular thermochromic pigment, close up.</span><span data-l="es">Pigmento termocromático granular, de cerca.</span></figcaption></figure><figure><img src="../../assets/projects/huesped-errante/huesped-proceso-02-cable-y-pigmento.jpg" alt="Heating cable and pigment tests on the aluminium." loading="lazy"><figcaption><span data-l="en">Heating cable and pigment tests on the aluminium.</span><span data-l="es">Cable de calor y pruebas de pigmento sobre el aluminio.</span></figcaption></figure><figure><img src="../../assets/projects/huesped-errante/huesped-proceso-04-conexion.jpg" alt="Wiring the piece." loading="lazy"><figcaption><span data-l="en">Wiring the piece.</span><span data-l="es">Conectando la pieza.</span></figcaption></figure><figure><img src="../../assets/projects/huesped-errante/huesped-proceso-05-montaje.jpg" alt="Installing the piece in the room." loading="lazy"><figcaption><span data-l="en">Installing the piece in the room.</span><span data-l="es">Instalando la pieza en la sala.</span></figcaption></figure></div>
+  </section>
+  
+
+  <nav class="w-pager" aria-label="More works">
+    <a href="../../works/doll-house/index.html"><small><span data-l="en">Earlier</span><span data-l="es">Anterior</span></small><span data-l="en">Doll House</span><span data-l="es">Casa de Muñecas</span></a>
+    <a class="nx" href="../../works/synthetic-ecosystems/index.html"><small><span data-l="en">Later</span><span data-l="es">Siguiente</span></small><span data-l="en">Synthetic Ecosystems</span><span data-l="es">Ecosistemas sintéticos</span></a>
+  </nav>
+</article>
+
+</main>
+<footer class="foot">
+  <span>© 2026 Paula Ojeda · <span data-l="en">Bogotá and Santander, Colombia</span><span data-l="es">Bogotá y Santander, Colombia</span></span>
+  <span><a href="mailto:mariapaulaojedagomez@gmail.com">mariapaulaojedagomez@gmail.com</a> · <a href="https://www.behance.net/PauOjedaG">Behance</a> · <a href="https://www.linkedin.com/in/paula-ojeda-962331361/">LinkedIn</a> · <a href="https://github.com/pau-oj">GitHub</a> · <a href="https://www.instagram.com/bubblegum_pau">Instagram</a></span>
+</footer>
+<script src="../../assets/js/field.js"></script>
+<script src="../../assets/js/gen.js"></script>
+<script src="../../assets/js/v3.js"></script>
+</body>
+</html>

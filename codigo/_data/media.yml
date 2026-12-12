@@ -1,0 +1,15 @@
+# Medios (campo media de cada obra) en inglés y español.
+Installation: { en: "Installation", es: "Instalación" }
+Sound: { en: "Sound", es: "Sonido" }
+Electronics: { en: "Electronics", es: "Electrónica" }
+Textile: { en: "Textile", es: "Textil" }
+Code: { en: "Code", es: "Código" }
+Fieldwork: { en: "Fieldwork", es: "Trabajo de campo" }
+Materials: { en: "Materials", es: "Materiales" }
+Performance: { en: "Performance", es: "Performance" }
+Painting: { en: "Painting", es: "Pintura" }
+Photography: { en: "Photography", es: "Fotografía" }
+Sculpture: { en: "Sculpture", es: "Escultura" }
+Machine learning: { en: "Machine learning", es: "Aprendizaje automático" }
+Data visualization: { en: "Data visualization", es: "Visualización de datos" }
+Generative art: { en: "Generative art", es: "Arte generativo" }

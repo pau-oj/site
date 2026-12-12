@@ -1,0 +1,140 @@
+# Textos fijos del sitio en los dos idiomas.
+skip: { en: "Skip to content", es: "Saltar al contenido" }
+tagline: { en: "Artist / Designer", es: "Artista / Diseñadora" }
+nav_home: { en: "Transect", es: "Transecto" }
+nav_works: { en: "Works", es: "Obra" }
+nav_about: { en: "About", es: "Sobre mí" }
+
+# Inicio (el transecto)
+hero_title: { en: "Paula<br>Ojeda.", es: "Paula<br>Ojeda." }
+hero_sub:
+  en: "> From the silence of the Andes to the friction of the city. Situated interfaces that translate social inequality."
+  es: "> Del silencio de los Andes a la fricción de la ciudad. Interfaces situadas que traducen la desigualdad social."
+explore: { en: "Explore the transect", es: "Recorre el transecto" }
+c1_title: { en: "The Silent Archive.", es: "El archivo silencioso." }
+c1_num: { en: "01. Inquiry", es: "01. Indagación" }
+c1_head: { en: "Origin: Páramo [3,200 masl]", es: "Origen: Páramo [3.200 msnm]" }
+c1_text:
+  en: "My research begins in the silence of the high Andes, in the countryside of Santander where my family comes from. Here I investigate materials as political actors: the kaolin of Cachirí, the fique, the small data of what is disappearing."
+  es: "Mi investigación empieza en el silencio de los Andes altos, en el campo santandereano de donde viene mi familia. Aquí investigo los materiales como actores políticos: el caolín de Cachirí, el fique, los datos pequeños de lo que está desapareciendo."
+c1_link: { en: "Materialización de la Disonancia →", es: "Materialización de la Disonancia →" }
+c2_title: { en: "The Physics of Inequality.", es: "La física de la desigualdad." }
+c2_num: { en: "02. Context", es: "02. Contexto" }
+c2_head: { en: "Context: Bogotá [2,600 masl]", es: "Contexto: Bogotá [2.600 msnm]" }
+c2_text:
+  en: "Descending into the city, the silence breaks. Ladrilludo is an acoustic probe disguised as a brick: by dragging sensors through the streets, I record the invisible weight of social stratification. Centinela turns the same question to the algorithms that watch us."
+  es: "Al bajar a la ciudad, el silencio se rompe. Ladrilludo es una sonda acústica disfrazada de ladrillo: arrastrando sensores por las calles, registro el peso invisible de la estratificación social. Centinela le hace la misma pregunta a los algoritmos que nos vigilan."
+c2_link: { en: "Ladrilludo →", es: "Ladrilludo →" }
+c3_title: { en: "Recursive Mutation.", es: "Mutación recursiva." }
+c3_num: { en: "03. Method", es: "03. Método" }
+c3_head: { en: "Method: Magdalena [100 masl]", es: "Método: Magdalena [100 msnm]" }
+c3_text:
+  en: "In the heat of the river valley, technology must adapt or die. This is recursividad: hacking scarcity to produce abundance. Fique, leather and jacquard wired to electronics until they wear down, as in Límite."
+  es: "En el calor del valle del río, la tecnología se adapta o muere. Esto es la recursividad: hackear la escasez para producir abundancia. Fique, cuero y jacquard conectados a la electrónica hasta desgastarse, como en Límite."
+c3_link: { en: "Límite →", es: "Límite →" }
+selected: { en: "Selected Works", es: "Obras seleccionadas" }
+see_all: { en: "See all works", es: "Ver toda la obra" }
+
+# Works
+works_title: { en: "Research & Works", es: "Investigación y obra" }
+all_works: { en: "All works", es: "Toda la obra" }
+all_desc: { en: "Archive overview: chronological display of all inquiries.", es: "Vista del archivo: todas las indagaciones en orden cronológico." }
+no_match: { en: "Nothing here yet.", es: "Todavía no hay nada aquí." }
+
+# Página de obra
+back: { en: "← Works", es: "← Obra" }
+year: { en: "Year", es: "Año" }
+context: { en: "Context", es: "Contexto" }
+place: { en: "Place", es: "Lugar" }
+my_role: { en: "My role", es: "Mi rol" }
+authorship: { en: "Authorship", es: "Autoría" }
+how: { en: "How it works", es: "Cómo funciona" }
+documentation: { en: "Field documentation", es: "Documentación" }
+went: { en: "Where it went", es: "A dónde llegó" }
+team: { en: "Research team & roles", es: "Equipo y roles" }
+earlier: { en: "Earlier", es: "Anterior" }
+later: { en: "Later", es: "Siguiente" }
+
+# Sobre mí
+about_title: { en: "Trajectory & Thought", es: "Trayectoria y pensamiento" }
+core: { en: "Core inquiries", es: "Preguntas centrales" }
+cv_download: { en: "Download full CV [PDF]", es: "Descargar CV completo [PDF]" }
+cv_education: { en: "Education", es: "Formación" }
+cv_publications: { en: "Publications & talks", es: "Publicaciones y charlas" }
+cv_research: { en: "International residencies & research", es: "Residencias internacionales e investigación" }
+cv_practice: { en: "Professional practice", es: "Práctica profesional" }
+cv_exhibitions: { en: "Selected exhibitions", es: "Exposiciones seleccionadas" }
+cv_teaching: { en: "Teaching & assistantships", es: "Docencia y monitorías" }
+cv_awards: { en: "Awards & grants", es: "Premios y becas" }
+cv_leadership: { en: "Leadership & service", es: "Liderazgo y servicio" }
+cv_skills: { en: "Technical toolkit", es: "Herramientas técnicas" }
+contact: { en: "Contact", es: "Contacto" }
+connect: { en: "Connect", es: "Redes" }
+location: { en: "Bogotá and Santander, Colombia", es: "Bogotá y Santander, Colombia" }
+process: { en: "Process & iterations", es: "Proceso e iteraciones" }
+failed: { en: "What failed", es: "Qué falló" }
+decision: { en: "Decision", es: "Decisión" }
+print_btn: { en: "Print / save as PDF", es: "Imprimir / guardar PDF" }
+print_title: { en: "Portfolio", es: "Portafolio" }
+
+# v3
+nav_index: { en: "Index", es: "Índice" }
+nav_practice: { en: "Practice", es: "Práctica" }
+v3_role: { en: "Artist, designer & researcher", es: "Artista, diseñadora e investigadora" }
+v3_statement:
+  en: "I research how matter carries power. I build installations, objects and systems where clay, fibre, sensors and code behave, to make the frictions of a territory visible and audible: from the páramo of Santander to the streets of Bogotá."
+  es: "Investigo cómo la materia carga con el poder. Construyo instalaciones, objetos y sistemas donde la arcilla, las fibras, los sensores y el código se comportan, para volver visibles y audibles las fricciones de un territorio: del páramo de Santander a las calles de Bogotá."
+v3_hint: { en: "move the cursor: friction makes dissonance", es: "mueve el cursor: la fricción produce disonancia" }
+v3_practice: { en: "Three lines of practice", es: "Tres líneas de práctica" }
+v3_index: { en: "Index of works", es: "Índice de obras" }
+v3_now: { en: "Now", es: "Ahora" }
+v3_about: { en: "About", es: "Sobre mí" }
+v3_more: { en: "Full trajectory →", es: "Trayectoria completa →" }
+col_no: { en: "No.", es: "N.º" }
+col_work: { en: "Work", es: "Obra" }
+col_line: { en: "Line", es: "Línea" }
+col_medium: { en: "Medium", es: "Medio" }
+col_auth: { en: "Authorship", es: "Autoría" }
+col_year: { en: "Year", es: "Año" }
+solo_s: { en: "Solo", es: "Individual" }
+team_s: { en: "Team", es: "Colectiva" }
+all_s: { en: "All", es: "Todo" }
+works_page: { en: "Works", es: "Obras" }
+works_lede: { en: "Every work, searchable by line of practice, material, medium and authorship.", es: "Toda la obra, buscable por línea de práctica, material, medio y autoría." }
+f_line: { en: "Line", es: "Línea" }
+f_material: { en: "Material", es: "Material" }
+f_medium: { en: "Medium", es: "Medio" }
+f_auth: { en: "Authorship", es: "Autoría" }
+search_ph: { en: "Search works…", es: "Buscar obras…" }
+clear: { en: "Clear", es: "Limpiar" }
+results: { en: "works", es: "obras" }
+see_works: { en: "See works", es: "Ver obras" }
+connections: { en: "Connections through matter", es: "Conexiones a través de la materia" }
+connections_lede: { en: "Works do not stand alone: they share matter. Works are the solid blocks with crosshairs, coloured by line of practice; materials are the framed squares, coloured by family. Hover to follow a thread, click to zoom in and read.", es: "Las obras no están solas: comparten materia. Las obras son los bloques con mira, con el color de su línea de práctica; los materiales son los cuadros enmarcados, con el color de su familia. Pasa el cursor para seguir un hilo y haz clic para acercarte y leer." }
+all_works_link: { en: "All works, with filters →", es: "Toda la obra, con filtros →" }
+key_work: { en: "Key work", es: "Obra clave" }
+filters: { en: "Filters", es: "Filtros" }
+c_works: { en: "Works · by line", es: "Obras · por línea" }
+c_mats: { en: "Matter · by family", es: "Materia · por familia" }
+c_hint: { en: "Select a work or a material.", es: "Selecciona una obra o un material." }
+c_open: { en: "Open the work →", es: "Abrir la obra →" }
+c_made: { en: "Made with", es: "Hecha con" }
+c_used: { en: "Used in", es: "Presente en" }
+c_inworks: { en: "See these works in Works →", es: "Ver estas obras en Obras →" }
+c_shared: { en: "Shares matter with", es: "Comparte materia con" }
+c_most: { en: "Most shared", es: "Más compartido" }
+c_works_n: { en: "works", es: "obras" }
+c_lines: { en: "Works · line", es: "Obras · línea" }
+c_fams: { en: "Materials · family", es: "Materiales · familia" }
+c_all: { en: "See all", es: "Ver todo" }
+c_inline: { en: "Works in this line", es: "Obras en esta línea" }
+c_infam: { en: "Materials in this family", es: "Materiales de esta familia" }
+
+# v3.1
+v3_kicker: { en: "Artist, designer & researcher · Materializing dissonance", es: "Artista, diseñadora e investigadora · Materializar la disonancia" }
+more_filters: { en: "More filters: material, medium, authorship", es: "Más filtros: material, medio, autoría" }
+materials_h: { en: "Materials", es: "Materiales" }
+fact_h: { en: "Fact sheet", es: "Ficha" }
+cv_g_research: { en: "Research", es: "Investigación" }
+cv_g_work: { en: "Exhibitions & recognition", es: "Exposiciones y reconocimientos" }
+cv_g_practice: { en: "Practice & teaching", es: "Práctica y docencia" }

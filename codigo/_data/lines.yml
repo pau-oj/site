@@ -1,0 +1,26 @@
+# Tus categorías (los filtros de la página Works). En cada obra pones una o varias:
+#   lines: [tangible, systems]
+# Los campos que terminan en _es son la versión en español.
+- id: tangible
+  name: Tangible Friction
+  name_es: Fricción tangible
+  text: Clay, fibre, sensors and sound that make public space and territory speak.
+  text_es: Arcilla, fibras, sensores y sonido que hacen hablar al espacio público y al territorio.
+  key: ladrilludo          # obra clave que se muestra en el inicio
+- id: body
+  name: Body Narratives
+  name_es: Narrativas del cuerpo
+  text: Electronics, photography and performance on gender, the body and the intimate.
+  text_es: Electrónica, fotografía y performance sobre el género, el cuerpo y lo íntimo.
+  key: huesped-errante
+- id: systems
+  name: Living Systems
+  name_es: Sistemas vivos
+  text: "Code, sensors and machine learning: what technical systems see, hear and leave out."
+  text_es: "Código, sensores y aprendizaje automático: lo que los sistemas técnicos ven, oyen y dejan por fuera."
+  key: centinela
+- id: lab
+  name: "[ Lab / Sketches ]"
+  name_es: "[ Laboratorio / Bocetos ]"
+  text: Daily experiments, failures, and code sketches.
+  text_es: Experimentos diarios, fallos y bocetos de código.

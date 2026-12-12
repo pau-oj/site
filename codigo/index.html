@@ -1,0 +1,64 @@
+---
+layout: default
+title: Paula Ojeda
+home: true
+---
+{% assign works = site.projects | sort: "year" | reverse %}
+<section class="hero" data-zone-at="0">
+  <p class="kicker">{% include t.html k="v3_kicker" %}</p>
+  <h1 class="hero-title">{% include t.html k="hero_title" %}</h1>
+  <p class="statement">{% include t.html k="v3_statement" %}</p>
+  <p class="hint" aria-hidden="true">↳ {% include t.html k="v3_hint" %}</p>
+  <div class="coords" aria-hidden="true">7.49°N 72.99°W · Cachirí<br>4.60°N 74.07°W · Bogotá<br>7.06°N 73.85°W · Magdalena Medio</div>
+</section>
+
+<section class="practice" id="practice" data-zone-at="1">
+  <h2 class="sec-title"><b>01</b>{% include t.html k="v3_practice" %}</h2>
+  <div class="lines">
+  {% for l in site.data.lines %}{% if l.id != "lab" %}
+    {% assign lw = works | where_exp: "w", "w.lines contains l.id" %}{% if l.key %}{% assign key = lw | where_exp: "w", "w.slug == l.key" | first %}{% else %}{% assign key = lw | where: "featured", true | first %}{% endif %}{% unless key %}{% assign key = lw | first %}{% endunless %}
+    <article class="line" data-line="{{ l.id }}">
+      <canvas class="gen" data-gen="{{ l.id }}" aria-hidden="true"></canvas>
+      <h3>{% include bi.html en=l.name es=l.name_es %}</h3>
+      <p>{% include bi.html en=l.text es=l.text_es %}</p>
+      <div class="key"><small>{% include t.html k="key_work" %}</small><a href="{{ key.url | relative_url }}">{% include bi.html en=key.title es=key.title_es %} <span>{{ key.year }}</span></a></div>
+      <a class="line-more" href="{{ '/works/' | relative_url }}?line={{ l.id }}">{% include t.html k="see_works" %} ({{ lw.size }}) →</a>
+    </article>
+  {% endif %}{% endfor %}
+  </div>
+</section>
+
+<section class="connect" id="connect" data-zone-at="1.4">
+  <h2 class="sec-title"><b>02</b>{% include t.html k="connections" %}</h2>
+  <p class="connect-lede">{% include t.html k="connections_lede" %}</p>
+  <div class="net" id="net-wrap">
+    <svg id="net" role="img" aria-label="Network: works connected to the materials they are made with"><g id="net-view"></g></svg>
+    <div class="net-legend" id="net-legend">
+      <div><small>{% include t.html k="c_lines" %}</small>{% for l in site.data.lines %}{% if l.id != "lab" %}<button type="button" data-zl="{{ l.id }}"><i class="dot dot-{{ l.id }}"></i>{% include bi.html en=l.name es=l.name_es %}</button>{% endif %}{% endfor %}</div>
+      <div><small>{% include t.html k="c_fams" %}</small>{% for c in site.data.material_cats %}<button type="button" data-zc="{{ c.id }}"><i class="sqr" style="background:{{ c.color }}"></i>{% include bi.html en=c.en es=c.es %}</button>{% endfor %}</div>
+    </div>
+    <button type="button" class="net-reset" id="net-reset" hidden>⤢ {% include t.html k="c_all" %}</button>
+    <aside class="net-card" id="net-card" aria-live="polite" hidden>
+      <button type="button" class="cp-close" id="cp-close" aria-label="Close">×</button>
+      <div id="cp-body"></div>
+    </aside>
+  </div>
+  <a class="more" href="{{ '/works/' | relative_url }}">{% include t.html k="all_works_link" %}</a>
+  <script type="application/json" id="c-data">{
+    "works":[{% for w in works %}{"id":{{ w.slug | jsonify }},"t":{{ w.title | jsonify }},"te":{{ w.title_es | default: w.title | jsonify }},"s":{{ w.subtitle | jsonify }},"se":{{ w.subtitle_es | default: w.subtitle | jsonify }},"u":{{ w.url | relative_url | jsonify }},"y":{{ w.year | jsonify }},"c":{% if w.cover and w.cover != "" %}{{ w.cover | relative_url | jsonify }}{% else %}null{% endif %},"solo":{% if w.solo %}true{% else %}false{% endif %},"l":{{ w.lines | jsonify }},"m":{{ w.materials | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
+    "mats":{ {% for m in site.data.materials %}{{ m[0] | jsonify }}:{"en":{{ m[1].en | jsonify }},"es":{{ m[1].es | jsonify }},"cat":{{ m[1].cat | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %} },
+    "cats":[{% for c in site.data.material_cats %}{"id":{{ c.id | jsonify }},"en":{{ c.en | jsonify }},"es":{{ c.es | jsonify }},"col":{{ c.color | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
+    "lines":[{% for l in site.data.lines %}{% if l.id != "lab" %}{"id":{{ l.id | jsonify }},"en":{{ l.name | jsonify }},"es":{{ l.name_es | jsonify }}},{% endif %}{% endfor %}null],
+    "works_url":{{ '/works/' | relative_url | jsonify }},
+    "T":{"open":{{ site.data.i18n.c_open | jsonify }},"made":{{ site.data.i18n.c_made | jsonify }},"used":{{ site.data.i18n.c_used | jsonify }},"inworks":{{ site.data.i18n.c_inworks | jsonify }},"shared":{{ site.data.i18n.c_shared | jsonify }},"hint":{{ site.data.i18n.c_hint | jsonify }},"most":{{ site.data.i18n.c_most | jsonify }},"n":{{ site.data.i18n.c_works_n | jsonify }},"solo":{{ site.data.i18n.solo_s | jsonify }},"team":{{ site.data.i18n.team_s | jsonify }},"fam":{{ site.data.i18n.c_fams | jsonify }},"line":{{ site.data.i18n.c_lines | jsonify }}}
+  }</script>
+</section>
+
+<section class="now" data-zone-at="2">
+  <h2 class="sec-title"><b>03</b>{% include t.html k="v3_about" %}</h2>
+  <div class="about-short">
+    <p class="bio" data-l="en">I define myself as a critical technologist navigating the tension between <em>high-fidelity engineering and the low-fidelity reality of the Global South.</em> My work does not seek to "solve" problems through accelerationism, but to stay with the trouble, using code, circuits, and biology to visualize the invisible frictions of territory.</p>
+    <p class="bio" data-l="es">Me defino como una tecnóloga crítica que navega la tensión entre <em>la ingeniería de alta fidelidad y la realidad de baja fidelidad del Sur Global.</em> Mi trabajo no busca "resolver" problemas desde el aceleracionismo, sino quedarse con el problema, usando código, circuitos y biología para visualizar las fricciones invisibles del territorio.</p>
+    <a class="more" href="{{ '/about/' | relative_url }}">{% include t.html k="v3_more" %}</a>
+  </div>
+</section>

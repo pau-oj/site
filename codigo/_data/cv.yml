@@ -1,0 +1,113 @@
+# Tu CV. Cada sección es una lista; agrega una línea nueva copiando una existente.
+# Los campos que terminan en _es son la versión en español (si faltan, se muestra el inglés).
+education:
+  - when: 2025 – now
+    when_es: 2025 – hoy
+    what: M.Des., Universidad de los Andes
+    what_es: Maestría en Diseño, Universidad de los Andes
+    note: Thesis line Materialización de la Disonancia, with fieldwork in Santander. Defense planned 2028.
+    note_es: Línea de tesis Materialización de la Disonancia, con trabajo de campo en Santander. Defensa prevista en 2028.
+  - when: 2022 – 2025
+    what: B.A. in Art, Universidad de los Andes
+    what_es: Pregrado en Arte, Universidad de los Andes
+    note: Emphasis in electronic and time-based media. Minors in Visual Computing, Photography and Creative Design.
+    note_es: Énfasis en medios electrónicos y artes temporales. Opciones en Computación Visual, Fotografía y Diseño Creativo.
+
+publications:
+  - when: 2027
+    what: Book chapter on Ladrilludo, in Worlding
+    what_es: Capítulo de libro sobre Ladrilludo, en Worlding
+    note: One of three volumes from the Caminar Diálogos Globales residency.
+    note_es: Uno de los tres volúmenes de la residencia Caminar Diálogos Globales.
+  - when: Apr 2027
+    when_es: Abr. 2027
+    what: Panel presentation, AERA Annual Meeting, Toronto
+    what_es: Presentación en panel, AERA Annual Meeting, Toronto
+    note: Worlding book panel, with Trish Osler and Anita Sinner.
+    note_es: Panel del libro Worlding, con Trish Osler y Anita Sinner.
+  - when: 2026
+    what: Centinela, Pabellón
+    note: Research paper in preparation.
+    note_es: Artículo de investigación en preparación.
+
+research:
+  - when: 2026 – now
+    when_es: 2026 – hoy
+    what: Researcher, Centinela, Creative Computing Lab, Universidad de los Andes
+    what_es: Investigadora, Centinela, Laboratorio de Computación Creativa, Universidad de los Andes
+    note: With artist Paolo Almario (Dyscrimina) and the Ubchihica network, Québec.
+    note_es: Con el artista Paolo Almario (Dyscrimina) y la red Ubchihica, Québec.
+  - when: 2025
+    what: Caminar Diálogos Globales residency
+    what_es: Residencia Caminar Diálogos Globales
+    note: With Concordia University, University of British Columbia and Helwan University.
+    note_es: Con Concordia University, University of British Columbia y Helwan University.
+  - when: 2025 – now
+    when_es: 2025 – hoy
+    what: Visual Computing Research Group
+    what_es: Grupo de Investigación en Computación Visual
+  - when: 2024 – 2025
+    what: Senda Research Group, experimental creative computing
+    what_es: Grupo de Investigación Senda, computación creativa experimental
+
+teaching:
+  - when: 2026
+    what: Graduate monitor, Diseño + Bits, Universidad de los Andes
+    what_es: Monitora de maestría, Diseño + Bits, Universidad de los Andes
+  - when: 2026
+    what: Teaching assistant, Pensamiento Algorítmico de Diseño, Universidad de los Andes
+    what_es: Asistente docente, Pensamiento Algorítmico de Diseño, Universidad de los Andes
+  - when: 2026
+    what: Research monitor, communications, Vicerrectoría Académica, Universidad de los Andes
+    what_es: Monitora de investigación en comunicaciones, Vicerrectoría Académica, Universidad de los Andes
+  - when: 2025
+    what: Workshop facilitator, Magical Animation lab, Cinemateca de Bogotá
+    what_es: Facilitadora de taller, laboratorio Animación Mágica, Cinemateca de Bogotá
+  - when: 2022 – 2025
+    what: Photography lab monitor and teaching assistant, Universidad de los Andes
+    what_es: Monitora del laboratorio de fotografía y asistente docente, Universidad de los Andes
+
+exhibitions:
+  - when: 2026
+    what: Pabellón (Centinela)
+  - when: 2025
+    what: Soledad, performative activation of La Soledad Suena
+    what_es: Soledad, activación performativa de La Soledad Suena
+  - when: 2025
+    what: Experimental Humanities Grant, winners' exhibition
+    what_es: Exposición de ganadores, Beca de Humanidades Experimentales
+  - when: 2024
+    what: Ecos, site-specific installation, Volver a los Andes
+    what_es: Ecos, instalación de sitio específico, Volver a los Andes
+  - when: 2024
+    what: 18 Uvas en un Viñal, Interáreas collective exhibition
+    what_es: 18 Uvas en un Viñal, exposición colectiva Interáreas
+  - when: 2022
+    what: Ficciones a Color, Galería Valenzuela Klenner
+
+awards:
+  - when: 2025
+    what: Winner, Mega Challenge "Entornos Futuros de Aprendizaje" (Kassani)
+    what_es: Ganadora, Mega Challenge "Entornos Futuros de Aprendizaje" (Kassani)
+  - when: 2024
+    what: Experimental Humanities Grant, Universidad de los Andes
+    what_es: Beca de Humanidades Experimentales, Universidad de los Andes
+
+leadership:
+  - when: 2024 – 2025
+    what: General Secretary and faculty representative, Consejo Estudiantil Uniandino
+    what_es: Secretaria General y representante de facultad, Consejo Estudiantil Uniandino
+
+skills:
+  - what: Creative technology
+    what_es: Tecnología creativa
+    note: TouchDesigner, Arduino, physical computing, sensors, creative coding (p5.js, Python), HTML/CSS/JS
+    note_es: TouchDesigner, Arduino, computación física, sensores, programación creativa (p5.js, Python), HTML/CSS/JS
+  - what: Fabrication
+    what_es: Fabricación
+    note: Circuit design, woodworking, textiles, analog photography and darkroom
+    note_es: Diseño de circuitos, carpintería, textiles, fotografía análoga y cuarto oscuro
+  - what: Languages
+    what_es: Idiomas
+    note: Spanish (native), English (fluent), Mandarin (basic)
+    note_es: Español (nativo), inglés (fluido), mandarín (básico)

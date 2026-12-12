@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){var l,d=document.documentElement;try{l=localStorage.getItem("lang")}catch(e){}var q=new URLSearchParams(location.search).get("lang");if(q==="es"||q==="en")l=q;if(!l)l=(navigator.language||"").slice(0,2)==="es"?"es":"en";d.setAttribute("data-lang",l);d.lang=l})()</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Soledad Suena · Paula Ojeda</title>
+<meta name="description" content="Kinect and TouchDesigner turn a poem about loneliness into a room that reacts to the body.">
+
+<link rel="canonical" href="https://pau-oj.github.io/works/la-soledad-suena/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Paula Ojeda">
+<meta property="og:title" content="La Soledad Suena · Paula Ojeda">
+<meta property="og:description" content="Kinect and TouchDesigner turn a poem about loneliness into a room that reacts to the body.">
+<meta property="og:url" content="https://pau-oj.github.io/works/la-soledad-suena/">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="es_CO">
+<meta property="og:image" content="https://pau-oj.github.io/assets/projects/la-soledad-suena/soledad-01-cama-y-poema.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Paula Ojeda">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23f4f5f7'/><polygon points='16,3 20,12 30,13 22,19 25,29 16,23 7,29 10,19 2,13 12,12' fill='%23cc4422'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/v3.css">
+
+</head>
+<body class="inner work" data-zone="0" data-seed="16">
+<a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="es">Saltar al contenido</span></a>
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+<header class="bar">
+  <a class="bar-name" href="../../index.html">Paula Ojeda<span><span data-l="en">Artist, designer & researcher</span><span data-l="es">Artista, diseñadora e investigadora</span></span></a>
+  <div class="bar-read" aria-hidden="true"><span id="r-zone">PÁRAMO</span> · <span id="r-alt">3200</span> m · <span id="r-fric">0.00</span> fr</div>
+  <nav class="bar-nav" aria-label="Main">
+    <a href="../../works/index.html" aria-current="page"><span data-l="en">Works</span><span data-l="es">Obras</span></a>
+    <a href="../../about/index.html" ><span data-l="en">About</span><span data-l="es">Sobre mí</span></a>
+    <button class="langbtn" id="langbtn" type="button"><span data-l="en" lang="es">ES</span><span data-l="es" lang="en">EN</span></button>
+  </nav>
+</header>
+
+<main id="main">
+
+
+<svg class="defs" aria-hidden="true" width="0" height="0"><filter id="disp"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.03" numOctaves="2" seed="16"><animate attributeName="baseFrequency" dur="9s" values="0.008 0.03;0.012 0.06;0.008 0.03" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="22" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<article class="work-page">
+  <header class="w-head">
+    <a class="w-back" href="../../works/index.html">← <span data-l="en">Works</span><span data-l="es">Obras</span></a>
+    <div class="w-meta">
+      <div><span><span data-l="en">Year</span><span data-l="es">Año</span></span>2025 · Bogotá</div>
+      <div><span><span data-l="en">Context</span><span data-l="es">Contexto</span></span><span data-l="en">Cuerpos y artefactos digitales (ARQDIS, DISO 2431), Universidad de los Andes, 2025-1. Open showing on May 23, 2025.</span><span data-l="es">Cuerpos y artefactos digitales (ARQDIS, DISO 2431), Universidad de los Andes, 2025-1. Muestra abierta el 23 de mayo de 2025.</span></div>
+      <div><span><span data-l="en">My role</span><span data-l="es">Mi rol</span></span><span data-l="en">Team; my role: visual programming in TouchDesigner, hardware setup, sound design</span><span data-l="es">Colectiva; mi rol: programación visual en TouchDesigner, montaje de hardware, diseño sonoro</span></div>
+      <div><span><span data-l="en">Medium</span><span data-l="es">Medio</span></span>Installation, Sound, Code</div>
+    </div>
+    <h1 class="w-title">La Soledad Suena</h1>
+    <p class="w-q"><span data-l="en">Is loneliness silence, or a frequency you only hear when you move inside it?</span><span data-l="es">¿La soledad es silencio, o una frecuencia que solo se oye cuando te mueves dentro de ella?</span></p>
+    
+  </header>
+
+  <figure class="w-media">
+    <img class="disp" src="../../assets/projects/la-soledad-suena/soledad-01-cama-y-poema.jpg" alt="La Soledad Suena">
+  </figure>
+
+  
+  <section class="w-flow" aria-label="How it works">
+    <h2><span data-l="en">How it works</span><span data-l="es">Cómo funciona</span></h2>
+    <ol><li><span>01 · <span data-l="en">Sensing</span><span data-l="es">Sensado</span></span><strong><span data-l="en">Kinect depth sensor</span><span data-l="es">Sensor de profundidad Kinect</span></strong><em><span data-l="en">real-time skeletal and point-cloud tracking</span><span data-l="es">seguimiento de esqueleto y nube de puntos en tiempo real</span></em></li><li><span>02 · <span data-l="en">Computation</span><span data-l="es">Cómputo</span></span><strong>TouchDesigner</strong><em><span data-l="en">GLSL shading and reactive visual logic</span><span data-l="es">shaders GLSL y lógica visual reactiva</span></em></li><li><span>03 · <span data-l="en">Sound</span><span data-l="es">Sonido</span></span><strong><span data-l="en">Generative soundscape</span><span data-l="es">Paisaje sonoro generativo</span></strong><em><span data-l="en">field recordings of domestic noise and synthesis</span><span data-l="es">grabaciones de ruido doméstico y síntesis</span></em></li></ol>
+  </section>
+  
+
+  <div class="w-body">
+    <div class="prose"><div data-l="en"><p><em>La Soledad Suena</em> translates the poetic structure of loneliness into a reactive space. A Kinect captures the room’s depth map and isolates the visitor; that data drives the opacity and distortion of the projection, leaving a ghostly latency between a person and their digital shadow.</p>
+
+<p>The silence of the room is deceptive. As the body moves, it triggers layers of domestic noise, the hum of a fridge, the friction of fabric, so the visitor has to inhabit the soundscape of isolation. My role was to translate Daniela Reyes’ poem into code, metaphors into algorithms.</p>
+
+</div><div data-l="es">
+
+<p><em>La Soledad Suena</em> traduce la estructura poética de la soledad a un espacio reactivo. Un Kinect capta el mapa de profundidad del cuarto y aísla a quien visita; esos datos controlan la opacidad y la distorsión de la proyección y dejan un retraso fantasmal entre la persona y su sombra digital.</p>
+
+<p>El silencio del cuarto engaña. Cuando el cuerpo se mueve, activa capas de ruido doméstico, el zumbido de una nevera, el roce de la tela, y quien visita tiene que habitar el paisaje sonoro del aislamiento. Mi rol fue traducir el poema de Daniela Reyes a código, las metáforas a algoritmos.</p>
+</div></div>
+    <aside class="w-side">
+      
+      <h3><span data-l="en">Materials</span><span data-l="es">Materiales</span></h3>
+      <ul class="w-mats"><li><a href="../../works/index.html?mat=sensors"><span data-l="en">Sensors</span><span data-l="es">Sensores</span></a></li><li><a href="../../works/index.html?mat=electronics"><span data-l="en">Electronics</span><span data-l="es">Electrónica</span></a></li></ul>
+      
+      
+      <h3><span data-l="en">Where it went</span><span data-l="es">A dónde llegó</span></h3>
+      <ul class="outs"><li><span><span data-l="en">May 23, 2025</span><span data-l="es">23 de mayo de 2025</span></span><span data-l="en">Open showing, Universidad de los Andes</span><span data-l="es">Muestra abierta, Universidad de los Andes</span></li><li><span>2025</span><a href="https://www.behance.net/gallery/227174533/La-soledad-suena"><span data-l="en">Project on Behance</span><span data-l="es">Proyecto en Behance</span></a></li></ul>
+      
+      
+      <h3><span data-l="en">Research team & roles</span><span data-l="es">Equipo y roles</span></h3>
+      <p class="team"><span data-l="en">Ian Sebastián (art direction), Mariana Díaz (spatial design), Daniela Reyes (graphic design, original poem; Universidad Nacional), Lorena Reyes (industrial design; UNAM), Paula Ojeda</span><span data-l="es">Ian Sebastián (dirección de arte), Mariana Díaz (diseño espacial), Daniela Reyes (diseño gráfico, poema original; Universidad Nacional), Lorena Reyes (diseño industrial; UNAM), Paula Ojeda</span></p>
+      
+    </aside>
+  </div>
+
+  
+
+  
+  <div class="w-video"><iframe src="https://www.youtube-nocookie.com/embed/Jkfzf48_umk?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=Jkfzf48_umk&amp;playsinline=1&amp;rel=0&amp;modestbranding=1" title="Video: La Soledad Suena" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  
+
+  
+
+  
+
+  
+  <section class="w-sec">
+    <h2><span data-l="en">Field documentation</span><span data-l="es">Documentación</span></h2>
+    <div class="gal"><figure><img src="../../assets/projects/la-soledad-suena/soledad-02-poema-libro.jpg" alt="The poem by Daniela Reyes that the installation starts from." loading="lazy"><figcaption><span data-l="en">The poem by Daniela Reyes that the installation starts from.</span><span data-l="es">El poema de Daniela Reyes del que parte la instalación.</span></figcaption></figure><figure class="clip"><video src="../../assets/projects/la-soledad-suena/soledad-clip-01-cama.mp4" muted loop playsinline autoplay controls preload="metadata" aria-label="The bed, the only lit object in the room."></video><figcaption><span data-l="en">The bed, the only lit object in the room.</span><span data-l="es">La cama, el único objeto iluminado del cuarto.</span></figcaption></figure><figure><img src="../../assets/projects/la-soledad-suena/soledad-03-afiche-y-sala.jpg" alt="Poster and the room during the open showing." loading="lazy"><figcaption><span data-l="en">Poster and the room during the open showing.</span><span data-l="es">Afiche y sala durante la muestra abierta.</span></figcaption></figure></div>
+  </section>
+  
+
+  <nav class="w-pager" aria-label="More works">
+    <a href="../../works/babel/index.html"><small><span data-l="en">Earlier</span><span data-l="es">Anterior</span></small>BABEL</a>
+    <a class="nx" href="../../works/ladrilludo/index.html"><small><span data-l="en">Later</span><span data-l="es">Siguiente</span></small>Ladrilludo</a>
+  </nav>
+</article>
+
+</main>
+<footer class="foot">
+  <span>© 2026 Paula Ojeda · <span data-l="en">Bogotá and Santander, Colombia</span><span data-l="es">Bogotá y Santander, Colombia</span></span>
+  <span><a href="mailto:mariapaulaojedagomez@gmail.com">mariapaulaojedagomez@gmail.com</a> · <a href="https://www.behance.net/PauOjedaG">Behance</a> · <a href="https://www.linkedin.com/in/paula-ojeda-962331361/">LinkedIn</a> · <a href="https://github.com/pau-oj">GitHub</a> · <a href="https://www.instagram.com/bubblegum_pau">Instagram</a></span>
+</footer>
+<script src="../../assets/js/field.js"></script>
+<script src="../../assets/js/gen.js"></script>
+<script src="../../assets/js/v3.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+---
+layout: default
+title: Portfolio (PDF)
+permalink: /portfolio/
+summary: "Printable portfolio: every work on its own page."
+---
+{% assign ws = site.projects | sort: "year" | reverse %}
+<div class="page-wrap"><div class="about-container">
+  <section class="pf-cover">
+    <p class="pf-meta">{% include t.html k="print_title" %} · {{ site.time | date: "%Y" }}</p>
+    <h1 class="hero-title">{{ site.title }}</h1>
+    <div class="hero-subtitle">{% include t.html k="hero_sub" %}</div>
+    <p class="pf-meta">{% include t.html k="location" %}<br>{{ site.email }}<br>{{ site.url }}{{ site.baseurl }}</p>
+    <p><button class="print-btn" type="button">{% include t.html k="print_btn" %}</button></p>
+  </section>
+  {% for w in ws %}
+  <article class="pf-work">
+    <div class="pf-meta">{{ w.year }} · {{ w.place }} · {% include bi.html en=w.role es=w.role_es %}</div>
+    <h2>{% include bi.html en=w.title es=w.title_es %}</h2>
+    <p class="proj-subtitle">{% if w.question and w.question != "" %}{% include bi.html en=w.question es=w.question_es %}{% else %}{% include bi.html en=w.summary es=w.summary_es %}{% endif %}</p>
+    {% if w.cover and w.cover != "" %}<img class="pf-cover-img" src="{{ w.cover | relative_url }}" alt="">{% endif %}
+    <div class="prose">{% include body.html html=w.content %}</div>
+    {% if w.system %}<div class="tech-specs-grid flow">{% for s in w.system %}<div class="spec-item"><span class="tech-label">{% include bi.html en=s.label es=s.label_es %}</span><strong>{% include bi.html en=s.title es=s.title_es %}</strong><p>{% include bi.html en=s.note es=s.note_es %}</p></div>{% endfor %}</div>{% endif %}
+    {% if w.outputs %}<ul class="outputs">{% for o in w.outputs %}<li><span>{% include bi.html en=o.when es=o.when_es %}</span><div>{% include bi.html en=o.what es=o.what_es %}</div></li>{% endfor %}</ul>{% endif %}
+    {% if w.team and w.team != "" %}<p class="pf-meta">{% include t.html k="team" %}: {% include bi.html en=w.team es=w.team_es %}</p>{% endif %}
+    <p class="pf-meta">{{ site.url }}{{ w.url | relative_url }}</p>
+  </article>
+  {% endfor %}
+</div></div>

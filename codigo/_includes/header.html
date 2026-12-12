@@ -1,0 +1,13 @@
+<a class="skip" href="#main">{% include t.html k="skip" %}</a>
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+<header class="bar">
+  <a class="bar-name" href="{{ '/' | relative_url }}">Paula Ojeda<span>{% include t.html k="v3_role" %}</span></a>
+  <div class="bar-read" aria-hidden="true"><span id="r-zone">PÁRAMO</span> · <span id="r-alt">3200</span> m · <span id="r-fric">0.00</span> fr</div>
+  <nav class="bar-nav" aria-label="Main">
+    <a href="{{ '/works/' | relative_url }}" {% if page.url == "/works/" or page.collection == "projects" %}aria-current="page"{% endif %}>{% include t.html k="works_page" %}</a>
+    <a href="{{ '/about/' | relative_url }}" {% if page.url == "/about/" %}aria-current="page"{% endif %}>{% include t.html k="nav_about" %}</a>
+    <button class="langbtn" id="langbtn" type="button"><span data-l="en" lang="es">ES</span><span data-l="es" lang="en">EN</span></button>
+  </nav>
+</header>

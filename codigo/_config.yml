@@ -1,0 +1,48 @@
+# ─────────────────────────────────────────────
+#  Datos generales del sitio. Cambia aquí tu bio corta, enlaces y correo.
+# ─────────────────────────────────────────────
+title: Paula Ojeda
+description: >-
+  Colombian artist, designer and researcher. Installations, objects and systems
+  that treat materials, physical and digital, as political actors.
+lang: en
+# Imagen que sale al compartir el link del sitio (WhatsApp, correo, LinkedIn)
+og_image: /assets/projects/ladrilludo/ladrilludo_11.jpg
+email: mariapaulaojedagomez@gmail.com
+location: Bogotá and Santander, Colombia
+links:
+  - name: Behance
+    url: https://www.behance.net/PauOjedaG
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/paula-ojeda-962331361/
+  - name: GitHub
+    url: https://github.com/pau-oj
+  - name: Instagram
+    url: https://www.instagram.com/bubblegum_pau
+
+# El sitio vive en https://pau-oj.github.io/pau_site/
+# Si algún día compras un dominio propio, cambia baseurl a "".
+baseurl: /pau_site
+url: https://pau-oj.github.io
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+collections:
+  projects:
+    output: true
+    permalink: /works/:name/
+  lab:
+    output: false
+
+defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+
+exclude:
+  - README.md
+  - COMO-AGREGAR-PROYECTOS.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
